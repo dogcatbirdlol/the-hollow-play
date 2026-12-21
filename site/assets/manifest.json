@@ -1,11 +1,12 @@
 {
  "version": 2,
- "generated": "2026-12-21T15:22:45.326Z",
+ "generated": "2026-12-21T21:56:46.462Z",
  "counts": {
   "pbr_texture": 27,
   "hdri": 2,
-  "model": 84,
-  "foliage_atlas": 4
+  "model": 94,
+  "foliage_atlas": 4,
+  "character": 4
  },
  "errors": [],
  "assets": [
@@ -19,19 +20,23 @@
    "maps": {
     "color": {
      "hi": "textures/asphalt/color_1k.jpg",
-     "mobile": "textures/asphalt/color_512.jpg"
+     "mobile": "textures/asphalt/color_512.jpg",
+     "ktx2": "textures/asphalt/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/asphalt/normal_1k.jpg",
-     "mobile": "textures/asphalt/normal_512.jpg"
+     "mobile": "textures/asphalt/normal_512.jpg",
+     "ktx2": "textures/asphalt/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/asphalt/rough_1k.jpg",
-     "mobile": "textures/asphalt/rough_512.jpg"
+     "mobile": "textures/asphalt/rough_512.jpg",
+     "ktx2": "textures/asphalt/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/asphalt/ao_1k.jpg",
-     "mobile": "textures/asphalt/ao_512.jpg"
+     "mobile": "textures/asphalt/ao_512.jpg",
+     "ktx2": "textures/asphalt/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -60,19 +65,23 @@
    "maps": {
     "color": {
      "hi": "textures/brick/color_1k.jpg",
-     "mobile": "textures/brick/color_512.jpg"
+     "mobile": "textures/brick/color_512.jpg",
+     "ktx2": "textures/brick/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/brick/normal_1k.jpg",
-     "mobile": "textures/brick/normal_512.jpg"
+     "mobile": "textures/brick/normal_512.jpg",
+     "ktx2": "textures/brick/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/brick/rough_1k.jpg",
-     "mobile": "textures/brick/rough_512.jpg"
+     "mobile": "textures/brick/rough_512.jpg",
+     "ktx2": "textures/brick/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/brick/ao_1k.jpg",
-     "mobile": "textures/brick/ao_512.jpg"
+     "mobile": "textures/brick/ao_512.jpg",
+     "ktx2": "textures/brick/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -101,19 +110,23 @@
    "maps": {
     "color": {
      "hi": "textures/sidewalk/color_1k.jpg",
-     "mobile": "textures/sidewalk/color_512.jpg"
+     "mobile": "textures/sidewalk/color_512.jpg",
+     "ktx2": "textures/sidewalk/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/sidewalk/normal_1k.jpg",
-     "mobile": "textures/sidewalk/normal_512.jpg"
+     "mobile": "textures/sidewalk/normal_512.jpg",
+     "ktx2": "textures/sidewalk/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/sidewalk/rough_1k.jpg",
-     "mobile": "textures/sidewalk/rough_512.jpg"
+     "mobile": "textures/sidewalk/rough_512.jpg",
+     "ktx2": "textures/sidewalk/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/sidewalk/ao_1k.jpg",
-     "mobile": "textures/sidewalk/ao_512.jpg"
+     "mobile": "textures/sidewalk/ao_512.jpg",
+     "ktx2": "textures/sidewalk/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -142,15 +155,18 @@
    "maps": {
     "color": {
      "hi": "textures/concrete/color_1k.jpg",
-     "mobile": "textures/concrete/color_512.jpg"
+     "mobile": "textures/concrete/color_512.jpg",
+     "ktx2": "textures/concrete/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/concrete/normal_1k.jpg",
-     "mobile": "textures/concrete/normal_512.jpg"
+     "mobile": "textures/concrete/normal_512.jpg",
+     "ktx2": "textures/concrete/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/concrete/rough_1k.jpg",
-     "mobile": "textures/concrete/rough_512.jpg"
+     "mobile": "textures/concrete/rough_512.jpg",
+     "ktx2": "textures/concrete/rough_512.ktx2"
     }
    },
    "textureSize": {
@@ -179,15 +195,18 @@
    "maps": {
     "color": {
      "hi": "textures/plaster/color_1k.jpg",
-     "mobile": "textures/plaster/color_512.jpg"
+     "mobile": "textures/plaster/color_512.jpg",
+     "ktx2": "textures/plaster/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/plaster/normal_1k.jpg",
-     "mobile": "textures/plaster/normal_512.jpg"
+     "mobile": "textures/plaster/normal_512.jpg",
+     "ktx2": "textures/plaster/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/plaster/rough_1k.jpg",
-     "mobile": "textures/plaster/rough_512.jpg"
+     "mobile": "textures/plaster/rough_512.jpg",
+     "ktx2": "textures/plaster/rough_512.ktx2"
     }
    },
    "textureSize": {
@@ -216,15 +235,18 @@
    "maps": {
     "color": {
      "hi": "textures/paint_peel/color_1k.jpg",
-     "mobile": "textures/paint_peel/color_512.jpg"
+     "mobile": "textures/paint_peel/color_512.jpg",
+     "ktx2": "textures/paint_peel/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/paint_peel/normal_1k.jpg",
-     "mobile": "textures/paint_peel/normal_512.jpg"
+     "mobile": "textures/paint_peel/normal_512.jpg",
+     "ktx2": "textures/paint_peel/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/paint_peel/rough_1k.jpg",
-     "mobile": "textures/paint_peel/rough_512.jpg"
+     "mobile": "textures/paint_peel/rough_512.jpg",
+     "ktx2": "textures/paint_peel/rough_512.ktx2"
     }
    },
    "textureSize": {
@@ -253,15 +275,18 @@
    "maps": {
     "color": {
      "hi": "textures/tile/color_1k.jpg",
-     "mobile": "textures/tile/color_512.jpg"
+     "mobile": "textures/tile/color_512.jpg",
+     "ktx2": "textures/tile/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/tile/normal_1k.jpg",
-     "mobile": "textures/tile/normal_512.jpg"
+     "mobile": "textures/tile/normal_512.jpg",
+     "ktx2": "textures/tile/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/tile/rough_1k.jpg",
-     "mobile": "textures/tile/rough_512.jpg"
+     "mobile": "textures/tile/rough_512.jpg",
+     "ktx2": "textures/tile/rough_512.ktx2"
     }
    },
    "textureSize": {
@@ -290,19 +315,23 @@
    "maps": {
     "color": {
      "hi": "textures/wood_floor/color_1k.jpg",
-     "mobile": "textures/wood_floor/color_512.jpg"
+     "mobile": "textures/wood_floor/color_512.jpg",
+     "ktx2": "textures/wood_floor/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/wood_floor/normal_1k.jpg",
-     "mobile": "textures/wood_floor/normal_512.jpg"
+     "mobile": "textures/wood_floor/normal_512.jpg",
+     "ktx2": "textures/wood_floor/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/wood_floor/rough_1k.jpg",
-     "mobile": "textures/wood_floor/rough_512.jpg"
+     "mobile": "textures/wood_floor/rough_512.jpg",
+     "ktx2": "textures/wood_floor/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/wood_floor/ao_1k.jpg",
-     "mobile": "textures/wood_floor/ao_512.jpg"
+     "mobile": "textures/wood_floor/ao_512.jpg",
+     "ktx2": "textures/wood_floor/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -331,23 +360,28 @@
    "maps": {
     "color": {
      "hi": "textures/siding/color_1k.jpg",
-     "mobile": "textures/siding/color_512.jpg"
+     "mobile": "textures/siding/color_512.jpg",
+     "ktx2": "textures/siding/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/siding/normal_1k.jpg",
-     "mobile": "textures/siding/normal_512.jpg"
+     "mobile": "textures/siding/normal_512.jpg",
+     "ktx2": "textures/siding/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/siding/rough_1k.jpg",
-     "mobile": "textures/siding/rough_512.jpg"
+     "mobile": "textures/siding/rough_512.jpg",
+     "ktx2": "textures/siding/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/siding/ao_1k.jpg",
-     "mobile": "textures/siding/ao_512.jpg"
+     "mobile": "textures/siding/ao_512.jpg",
+     "ktx2": "textures/siding/ao_512.ktx2"
     },
     "metal": {
      "hi": "textures/siding/metal_1k.jpg",
-     "mobile": "textures/siding/metal_512.jpg"
+     "mobile": "textures/siding/metal_512.jpg",
+     "ktx2": "textures/siding/metal_512.ktx2"
     }
    },
    "textureSize": {
@@ -376,19 +410,23 @@
    "maps": {
     "color": {
      "hi": "textures/wood/color_1k.jpg",
-     "mobile": "textures/wood/color_512.jpg"
+     "mobile": "textures/wood/color_512.jpg",
+     "ktx2": "textures/wood/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/wood/normal_1k.jpg",
-     "mobile": "textures/wood/normal_512.jpg"
+     "mobile": "textures/wood/normal_512.jpg",
+     "ktx2": "textures/wood/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/wood/rough_1k.jpg",
-     "mobile": "textures/wood/rough_512.jpg"
+     "mobile": "textures/wood/rough_512.jpg",
+     "ktx2": "textures/wood/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/wood/ao_1k.jpg",
-     "mobile": "textures/wood/ao_512.jpg"
+     "mobile": "textures/wood/ao_512.jpg",
+     "ktx2": "textures/wood/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -417,19 +455,23 @@
    "maps": {
     "color": {
      "hi": "textures/metal/color_1k.jpg",
-     "mobile": "textures/metal/color_512.jpg"
+     "mobile": "textures/metal/color_512.jpg",
+     "ktx2": "textures/metal/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/metal/normal_1k.jpg",
-     "mobile": "textures/metal/normal_512.jpg"
+     "mobile": "textures/metal/normal_512.jpg",
+     "ktx2": "textures/metal/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/metal/rough_1k.jpg",
-     "mobile": "textures/metal/rough_512.jpg"
+     "mobile": "textures/metal/rough_512.jpg",
+     "ktx2": "textures/metal/rough_512.ktx2"
     },
     "metal": {
      "hi": "textures/metal/metal_1k.jpg",
-     "mobile": "textures/metal/metal_512.jpg"
+     "mobile": "textures/metal/metal_512.jpg",
+     "ktx2": "textures/metal/metal_512.ktx2"
     }
    },
    "textureSize": {
@@ -458,19 +500,23 @@
    "maps": {
     "color": {
      "hi": "textures/metal_plate/color_1k.jpg",
-     "mobile": "textures/metal_plate/color_512.jpg"
+     "mobile": "textures/metal_plate/color_512.jpg",
+     "ktx2": "textures/metal_plate/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/metal_plate/normal_1k.jpg",
-     "mobile": "textures/metal_plate/normal_512.jpg"
+     "mobile": "textures/metal_plate/normal_512.jpg",
+     "ktx2": "textures/metal_plate/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/metal_plate/rough_1k.jpg",
-     "mobile": "textures/metal_plate/rough_512.jpg"
+     "mobile": "textures/metal_plate/rough_512.jpg",
+     "ktx2": "textures/metal_plate/rough_512.ktx2"
     },
     "metal": {
      "hi": "textures/metal_plate/metal_1k.jpg",
-     "mobile": "textures/metal_plate/metal_512.jpg"
+     "mobile": "textures/metal_plate/metal_512.jpg",
+     "ktx2": "textures/metal_plate/metal_512.ktx2"
     }
    },
    "textureSize": {
@@ -499,19 +545,23 @@
    "maps": {
     "color": {
      "hi": "textures/bark/color_1k.jpg",
-     "mobile": "textures/bark/color_512.jpg"
+     "mobile": "textures/bark/color_512.jpg",
+     "ktx2": "textures/bark/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/bark/normal_1k.jpg",
-     "mobile": "textures/bark/normal_512.jpg"
+     "mobile": "textures/bark/normal_512.jpg",
+     "ktx2": "textures/bark/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/bark/rough_1k.jpg",
-     "mobile": "textures/bark/rough_512.jpg"
+     "mobile": "textures/bark/rough_512.jpg",
+     "ktx2": "textures/bark/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/bark/ao_1k.jpg",
-     "mobile": "textures/bark/ao_512.jpg"
+     "mobile": "textures/bark/ao_512.jpg",
+     "ktx2": "textures/bark/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -540,19 +590,23 @@
    "maps": {
     "color": {
      "hi": "textures/forest/color_1k.jpg",
-     "mobile": "textures/forest/color_512.jpg"
+     "mobile": "textures/forest/color_512.jpg",
+     "ktx2": "textures/forest/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/forest/normal_1k.jpg",
-     "mobile": "textures/forest/normal_512.jpg"
+     "mobile": "textures/forest/normal_512.jpg",
+     "ktx2": "textures/forest/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/forest/rough_1k.jpg",
-     "mobile": "textures/forest/rough_512.jpg"
+     "mobile": "textures/forest/rough_512.jpg",
+     "ktx2": "textures/forest/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/forest/ao_1k.jpg",
-     "mobile": "textures/forest/ao_512.jpg"
+     "mobile": "textures/forest/ao_512.jpg",
+     "ktx2": "textures/forest/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -581,19 +635,23 @@
    "maps": {
     "color": {
      "hi": "textures/grass/color_1k.jpg",
-     "mobile": "textures/grass/color_512.jpg"
+     "mobile": "textures/grass/color_512.jpg",
+     "ktx2": "textures/grass/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/grass/normal_1k.jpg",
-     "mobile": "textures/grass/normal_512.jpg"
+     "mobile": "textures/grass/normal_512.jpg",
+     "ktx2": "textures/grass/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/grass/rough_1k.jpg",
-     "mobile": "textures/grass/rough_512.jpg"
+     "mobile": "textures/grass/rough_512.jpg",
+     "ktx2": "textures/grass/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/grass/ao_1k.jpg",
-     "mobile": "textures/grass/ao_512.jpg"
+     "mobile": "textures/grass/ao_512.jpg",
+     "ktx2": "textures/grass/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -622,19 +680,23 @@
    "maps": {
     "color": {
      "hi": "textures/mud/color_1k.jpg",
-     "mobile": "textures/mud/color_512.jpg"
+     "mobile": "textures/mud/color_512.jpg",
+     "ktx2": "textures/mud/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/mud/normal_1k.jpg",
-     "mobile": "textures/mud/normal_512.jpg"
+     "mobile": "textures/mud/normal_512.jpg",
+     "ktx2": "textures/mud/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/mud/rough_1k.jpg",
-     "mobile": "textures/mud/rough_512.jpg"
+     "mobile": "textures/mud/rough_512.jpg",
+     "ktx2": "textures/mud/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/mud/ao_1k.jpg",
-     "mobile": "textures/mud/ao_512.jpg"
+     "mobile": "textures/mud/ao_512.jpg",
+     "ktx2": "textures/mud/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -663,19 +725,23 @@
    "maps": {
     "color": {
      "hi": "textures/roof/color_1k.jpg",
-     "mobile": "textures/roof/color_512.jpg"
+     "mobile": "textures/roof/color_512.jpg",
+     "ktx2": "textures/roof/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/roof/normal_1k.jpg",
-     "mobile": "textures/roof/normal_512.jpg"
+     "mobile": "textures/roof/normal_512.jpg",
+     "ktx2": "textures/roof/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/roof/rough_1k.jpg",
-     "mobile": "textures/roof/rough_512.jpg"
+     "mobile": "textures/roof/rough_512.jpg",
+     "ktx2": "textures/roof/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/roof/ao_1k.jpg",
-     "mobile": "textures/roof/ao_512.jpg"
+     "mobile": "textures/roof/ao_512.jpg",
+     "ktx2": "textures/roof/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -704,19 +770,23 @@
    "maps": {
     "color": {
      "hi": "textures/fabric/color_1k.jpg",
-     "mobile": "textures/fabric/color_512.jpg"
+     "mobile": "textures/fabric/color_512.jpg",
+     "ktx2": "textures/fabric/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/fabric/normal_1k.jpg",
-     "mobile": "textures/fabric/normal_512.jpg"
+     "mobile": "textures/fabric/normal_512.jpg",
+     "ktx2": "textures/fabric/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/fabric/rough_1k.jpg",
-     "mobile": "textures/fabric/rough_512.jpg"
+     "mobile": "textures/fabric/rough_512.jpg",
+     "ktx2": "textures/fabric/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/fabric/ao_1k.jpg",
-     "mobile": "textures/fabric/ao_512.jpg"
+     "mobile": "textures/fabric/ao_512.jpg",
+     "ktx2": "textures/fabric/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -745,19 +815,23 @@
    "maps": {
     "color": {
      "hi": "textures/denim/color_1k.jpg",
-     "mobile": "textures/denim/color_512.jpg"
+     "mobile": "textures/denim/color_512.jpg",
+     "ktx2": "textures/denim/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/denim/normal_1k.jpg",
-     "mobile": "textures/denim/normal_512.jpg"
+     "mobile": "textures/denim/normal_512.jpg",
+     "ktx2": "textures/denim/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/denim/rough_1k.jpg",
-     "mobile": "textures/denim/rough_512.jpg"
+     "mobile": "textures/denim/rough_512.jpg",
+     "ktx2": "textures/denim/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/denim/ao_1k.jpg",
-     "mobile": "textures/denim/ao_512.jpg"
+     "mobile": "textures/denim/ao_512.jpg",
+     "ktx2": "textures/denim/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -786,15 +860,18 @@
    "maps": {
     "color": {
      "hi": "textures/leather/color_1k.jpg",
-     "mobile": "textures/leather/color_512.jpg"
+     "mobile": "textures/leather/color_512.jpg",
+     "ktx2": "textures/leather/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/leather/normal_1k.jpg",
-     "mobile": "textures/leather/normal_512.jpg"
+     "mobile": "textures/leather/normal_512.jpg",
+     "ktx2": "textures/leather/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/leather/rough_1k.jpg",
-     "mobile": "textures/leather/rough_512.jpg"
+     "mobile": "textures/leather/rough_512.jpg",
+     "ktx2": "textures/leather/rough_512.ktx2"
     }
    },
    "textureSize": {
@@ -823,19 +900,23 @@
    "maps": {
     "color": {
      "hi": "textures/rock/color_1k.jpg",
-     "mobile": "textures/rock/color_512.jpg"
+     "mobile": "textures/rock/color_512.jpg",
+     "ktx2": "textures/rock/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/rock/normal_1k.jpg",
-     "mobile": "textures/rock/normal_512.jpg"
+     "mobile": "textures/rock/normal_512.jpg",
+     "ktx2": "textures/rock/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/rock/rough_1k.jpg",
-     "mobile": "textures/rock/rough_512.jpg"
+     "mobile": "textures/rock/rough_512.jpg",
+     "ktx2": "textures/rock/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/rock/ao_1k.jpg",
-     "mobile": "textures/rock/ao_512.jpg"
+     "mobile": "textures/rock/ao_512.jpg",
+     "ktx2": "textures/rock/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -864,19 +945,23 @@
    "maps": {
     "color": {
      "hi": "textures/stone/color_1k.jpg",
-     "mobile": "textures/stone/color_512.jpg"
+     "mobile": "textures/stone/color_512.jpg",
+     "ktx2": "textures/stone/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/stone/normal_1k.jpg",
-     "mobile": "textures/stone/normal_512.jpg"
+     "mobile": "textures/stone/normal_512.jpg",
+     "ktx2": "textures/stone/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/stone/rough_1k.jpg",
-     "mobile": "textures/stone/rough_512.jpg"
+     "mobile": "textures/stone/rough_512.jpg",
+     "ktx2": "textures/stone/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/stone/ao_1k.jpg",
-     "mobile": "textures/stone/ao_512.jpg"
+     "mobile": "textures/stone/ao_512.jpg",
+     "ktx2": "textures/stone/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -905,19 +990,23 @@
    "maps": {
     "color": {
      "hi": "textures/gravel/color_1k.jpg",
-     "mobile": "textures/gravel/color_512.jpg"
+     "mobile": "textures/gravel/color_512.jpg",
+     "ktx2": "textures/gravel/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/gravel/normal_1k.jpg",
-     "mobile": "textures/gravel/normal_512.jpg"
+     "mobile": "textures/gravel/normal_512.jpg",
+     "ktx2": "textures/gravel/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/gravel/rough_1k.jpg",
-     "mobile": "textures/gravel/rough_512.jpg"
+     "mobile": "textures/gravel/rough_512.jpg",
+     "ktx2": "textures/gravel/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/gravel/ao_1k.jpg",
-     "mobile": "textures/gravel/ao_512.jpg"
+     "mobile": "textures/gravel/ao_512.jpg",
+     "ktx2": "textures/gravel/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -946,19 +1035,23 @@
    "maps": {
     "color": {
      "hi": "textures/tile_hosp/color_1k.jpg",
-     "mobile": "textures/tile_hosp/color_512.jpg"
+     "mobile": "textures/tile_hosp/color_512.jpg",
+     "ktx2": "textures/tile_hosp/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/tile_hosp/normal_1k.jpg",
-     "mobile": "textures/tile_hosp/normal_512.jpg"
+     "mobile": "textures/tile_hosp/normal_512.jpg",
+     "ktx2": "textures/tile_hosp/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/tile_hosp/rough_1k.jpg",
-     "mobile": "textures/tile_hosp/rough_512.jpg"
+     "mobile": "textures/tile_hosp/rough_512.jpg",
+     "ktx2": "textures/tile_hosp/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/tile_hosp/ao_1k.jpg",
-     "mobile": "textures/tile_hosp/ao_512.jpg"
+     "mobile": "textures/tile_hosp/ao_512.jpg",
+     "ktx2": "textures/tile_hosp/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -987,19 +1080,23 @@
    "maps": {
     "color": {
      "hi": "textures/brick_dark/color_1k.jpg",
-     "mobile": "textures/brick_dark/color_512.jpg"
+     "mobile": "textures/brick_dark/color_512.jpg",
+     "ktx2": "textures/brick_dark/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/brick_dark/normal_1k.jpg",
-     "mobile": "textures/brick_dark/normal_512.jpg"
+     "mobile": "textures/brick_dark/normal_512.jpg",
+     "ktx2": "textures/brick_dark/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/brick_dark/rough_1k.jpg",
-     "mobile": "textures/brick_dark/rough_512.jpg"
+     "mobile": "textures/brick_dark/rough_512.jpg",
+     "ktx2": "textures/brick_dark/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/brick_dark/ao_1k.jpg",
-     "mobile": "textures/brick_dark/ao_512.jpg"
+     "mobile": "textures/brick_dark/ao_512.jpg",
+     "ktx2": "textures/brick_dark/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -1028,19 +1125,23 @@
    "maps": {
     "color": {
      "hi": "textures/creature_skin/color_1k.jpg",
-     "mobile": "textures/creature_skin/color_512.jpg"
+     "mobile": "textures/creature_skin/color_512.jpg",
+     "ktx2": "textures/creature_skin/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/creature_skin/normal_1k.jpg",
-     "mobile": "textures/creature_skin/normal_512.jpg"
+     "mobile": "textures/creature_skin/normal_512.jpg",
+     "ktx2": "textures/creature_skin/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/creature_skin/rough_1k.jpg",
-     "mobile": "textures/creature_skin/rough_512.jpg"
+     "mobile": "textures/creature_skin/rough_512.jpg",
+     "ktx2": "textures/creature_skin/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/creature_skin/ao_1k.jpg",
-     "mobile": "textures/creature_skin/ao_512.jpg"
+     "mobile": "textures/creature_skin/ao_512.jpg",
+     "ktx2": "textures/creature_skin/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -1069,19 +1170,23 @@
    "maps": {
     "color": {
      "hi": "textures/moss/color_1k.jpg",
-     "mobile": "textures/moss/color_512.jpg"
+     "mobile": "textures/moss/color_512.jpg",
+     "ktx2": "textures/moss/color_512.ktx2"
     },
     "normal": {
      "hi": "textures/moss/normal_1k.jpg",
-     "mobile": "textures/moss/normal_512.jpg"
+     "mobile": "textures/moss/normal_512.jpg",
+     "ktx2": "textures/moss/normal_512.ktx2"
     },
     "rough": {
      "hi": "textures/moss/rough_1k.jpg",
-     "mobile": "textures/moss/rough_512.jpg"
+     "mobile": "textures/moss/rough_512.jpg",
+     "ktx2": "textures/moss/rough_512.ktx2"
     },
     "ao": {
      "hi": "textures/moss/ao_1k.jpg",
-     "mobile": "textures/moss/ao_512.jpg"
+     "mobile": "textures/moss/ao_512.jpg",
+     "ktx2": "textures/moss/ao_512.ktx2"
     }
    },
    "textureSize": {
@@ -11399,7 +11504,7 @@
    ],
    "tris": {
     "hi": 64219,
-    "lite": 16989,
+    "lite": 18205,
     "source": null
    },
    "textures": {
@@ -11426,16 +11531,16 @@
       "name": "sedan_a_badge",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      },
      {
       "name": "sedan_a_plate",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      }
     ]
@@ -11553,10 +11658,10 @@
    "usage": "Marlowe Cadence (compact sedan): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: 2017 Chevrolet Cruze LTZ",
    "bytes": {
     "hi": 2345420,
-    "mobile": 2308316,
-    "lite": 188732
+    "mobile": 2325580,
+    "lite": 188340
    },
-   "optimization": "meshopt simplify null→64219 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 16989 tris",
+   "optimization": "meshopt simplify null→64219 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 18205 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11587,7 +11692,7 @@
    ],
    "tris": {
     "hi": 68682,
-    "lite": 17924,
+    "lite": 19550,
     "source": null
    },
    "textures": {
@@ -11614,16 +11719,16 @@
       "name": "sedan_b_badge",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      },
      {
       "name": "sedan_b_plate",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      }
     ]
@@ -11741,10 +11846,10 @@
    "usage": "Ostrander Meridian (mid-size sedan): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Volvo S90 Recharge (Free)",
    "bytes": {
     "hi": 1944780,
-    "mobile": 1906764,
-    "lite": 190124
+    "mobile": 1924816,
+    "lite": 197408
    },
-   "optimization": "meshopt simplify null→68682 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 17924 tris",
+   "optimization": "meshopt simplify null→68682 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19550 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11775,7 +11880,7 @@
    ],
    "tris": {
     "hi": 63345,
-    "lite": 15932,
+    "lite": 17877,
     "source": null
    },
    "textures": {
@@ -11802,16 +11907,16 @@
       "name": "pickup_badge",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      },
      {
       "name": "pickup_plate",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      }
     ]
@@ -11929,10 +12034,10 @@
    "usage": "Kessler Hauler 1500 (full-size crew-cab pickup): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: 2020 Chevrolet Silverado 1500 RST",
    "bytes": {
     "hi": 2134016,
-    "mobile": 2098288,
-    "lite": 234816
+    "mobile": 2115200,
+    "lite": 226200
    },
-   "optimization": "meshopt simplify null→63345 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 15932 tris",
+   "optimization": "meshopt simplify null→63345 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 17877 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11963,7 +12068,7 @@
    ],
    "tris": {
     "hi": 69226,
-    "lite": 19568,
+    "lite": 18139,
     "source": null
    },
    "textures": {
@@ -11990,16 +12095,16 @@
       "name": "minivan_badge",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      },
      {
       "name": "minivan_plate",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      }
     ]
@@ -12117,10 +12222,10 @@
    "usage": "Tremont Homestead (minivan): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Toyota Sienna 2016",
    "bytes": {
     "hi": 2428308,
-    "mobile": 2390516,
-    "lite": 253728
+    "mobile": 2408296,
+    "lite": 225820
    },
-   "optimization": "meshopt simplify null→69226 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19568 tris",
+   "optimization": "meshopt simplify null→69226 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 18139 tris",
    "status": "validated",
    "quality": 3
   },
@@ -12151,7 +12256,7 @@
    ],
    "tris": {
     "hi": 69541,
-    "lite": 17009,
+    "lite": 19564,
     "source": null
    },
    "textures": {
@@ -12210,48 +12315,48 @@
       "name": "police_badge",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      },
      {
       "name": "police_plate",
       "mime": "image/jpeg",
       "size": [
-       256,
-       128
+       512,
+       256
       ]
      },
      {
       "name": "police_detail_color",
       "mime": "image/jpeg",
       "size": [
-       256,
-       256
+       512,
+       512
       ]
      },
      {
       "name": "police_detail_mr",
       "mime": "image/jpeg",
       "size": [
-       256,
-       256
+       512,
+       512
       ]
      },
      {
       "name": "police_paint_color",
       "mime": "image/jpeg",
       "size": [
-       256,
-       256
+       512,
+       512
       ]
      },
      {
       "name": "police_decal_color",
       "mime": "image/jpeg",
       "size": [
-       256,
-       256
+       512,
+       512
       ]
      }
     ]
@@ -12361,10 +12466,1915 @@
    "usage": "Kessler Sentinel PI — Ashbourne Police (interceptor utility): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Police car SUV (Ford Police Interceptor Utility)",
    "bytes": {
     "hi": 3344568,
-    "mobile": 3191184,
-    "lite": 347560
+    "mobile": 3314064,
+    "lite": 520208
    },
-   "optimization": "meshopt simplify null→69541 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 17009 tris",
+   "optimization": "meshopt simplify null→69541 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19564 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "school_bus",
+   "kind": "model",
+   "category": "setpiece",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/8ff2a13f30914932a70c7950cfa58465",
+   "authors": [
+    "comrade1280"
+   ],
+   "path": {
+    "hi": "models/school_bus.glb",
+    "mobile": "models/mobile/school_bus.glb",
+    "lite": "models/mobile/school_bus_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    3.222,
+    3.371,
+    10
+   ],
+   "pivotMin": [
+    -1.649,
+    0,
+    -5
+   ],
+   "tris": {
+    "hi": 11476,
+    "lite": 11476,
+    "source": 11472
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "bus_color",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "bus_normal",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "bus_mr",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "bus_optics",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "bus_decals",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "bus_livery",
+      "mime": "image/png",
+      "size": [
+       1024,
+       128
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "bus_color",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "bus_normal",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "bus_mr",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "bus_optics",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "bus_decals",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "bus_livery",
+      "mime": "image/png",
+      "size": [
+       512,
+       64
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "bus_body",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "bus_paintedglass",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "bus_optics",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "bus_decals",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "bus_livery",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "MASK"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     3.222,
+     3.371,
+     10
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Sunshine, the yellow school bus (prologue, Ashbourne): from the trademark-free \"Generic civil service vehicles pack\"; windows painted black per the script, SUNSHINE lettering added (tools/assets/make_bus.mjs)",
+   "bytes": {
+    "hi": 1027384,
+    "mobile": 678880,
+    "lite": 322000
+   },
+   "optimization": "meshopt simplify 11472→11476 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 11476 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "chainlink_fence",
+   "kind": "model",
+   "category": "town",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/modular_chainlink_fence",
+   "authors": [
+    "James Ray Cock",
+    "Amal Kumar (wire material)"
+   ],
+   "path": {
+    "hi": "models/chainlink_fence.glb",
+    "mobile": "models/mobile/chainlink_fence.glb",
+    "lite": "models/mobile/chainlink_fence_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    1.914,
+    2.523,
+    0.149
+   ],
+   "pivotMin": [
+    -0.952,
+    0,
+    -0.075
+   ],
+   "tris": {
+    "hi": 4188,
+    "lite": 4188,
+    "source": 4188
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "fence_posts_color",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "fence_posts_normal",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "fence_posts_mr",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "fence_wire_alpha",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "fence_wire_normal",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "fence_wire_mr",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "fence_posts_color",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "fence_posts_normal",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "fence_posts_mr",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "fence_wire_alpha",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "fence_wire_normal",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "fence_wire_mr",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "fence_posts",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "fence_wire",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "MASK"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     1.914,
+     2.523,
+     0.149
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "chain-link fence kit (2 m panel + post), instanced along the quarantine line and the Bellwether perimeter (tools/assets/make_fence.mjs)",
+   "bytes": {
+    "hi": 2931476,
+    "mobile": 877480,
+    "lite": 757592
+   },
+   "optimization": "meshopt simplify 4188→4188 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4188 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "house_clapboard",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/f6d5c67192ae4bc5960ec32bcdfe1c75",
+   "authors": [
+    "davylyn4 (DenWarden)"
+   ],
+   "path": {
+    "hi": "models/house_clapboard.glb",
+    "mobile": "models/mobile/house_clapboard.glb",
+    "lite": "models/mobile/house_clapboard_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    5.601,
+    8.6,
+    9.856
+   ],
+   "pivotMin": [
+    -2.801,
+    0,
+    -4.928
+   ],
+   "tris": {
+    "hi": 8955,
+    "lite": 8858,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "HouseMain",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     5.601,
+     8.6,
+     9.856
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "two-storey white clapboard house with a wraparound porch (Ashbourne residential frontage). Source upload: \"Americ an Football House\"",
+   "bytes": {
+    "hi": 976788,
+    "mobile": 892696,
+    "lite": 246308
+   },
+   "optimization": "meshopt simplify null→8955 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 8858 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "store_general",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/826461e0501b44db8dc3962225b1e3c5",
+   "authors": [
+    "jimbogies"
+   ],
+   "path": {
+    "hi": "models/store_general.glb",
+    "mobile": "models/mobile/store_general.glb",
+    "lite": "models/mobile/store_general_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    16.641,
+    6.8,
+    9.659
+   ],
+   "pivotMin": [
+    -8.321,
+    0,
+    -4.829
+   ],
+   "tris": {
+    "hi": 3002,
+    "lite": 2810,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Metal09",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Translucent_Glass_Gray",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Brick07",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "GeneralStore",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "material",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Sidewalk01",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Asphalt02",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Concrete08",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Wood04",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Metal11",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "edge_color000255",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     16.641,
+     6.8,
+     9.659
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "one-storey brick general store (Main Street commercial). Source upload: \"Downtown City Building 04\"",
+   "bytes": {
+    "hi": 976952,
+    "mobile": 426988,
+    "lite": 254156
+   },
+   "optimization": "meshopt simplify null→3002 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2810 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "smokestacks",
+   "kind": "model",
+   "category": "institute",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/ffaf6bfbd8b84eb985dee2a35ba79440",
+   "authors": [
+    "FrodoUndead"
+   ],
+   "path": {
+    "hi": "models/smokestacks.glb",
+    "mobile": "models/mobile/smokestacks.glb",
+    "lite": "models/mobile/smokestacks_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    11.297,
+    34,
+    2.464
+   ],
+   "pivotMin": [
+    -5.648,
+    0,
+    -1.232
+   ],
+   "tris": {
+    "hi": 716,
+    "lite": 288,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Material.001",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     11.297,
+     34,
+     2.464
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Bellwether Institute smokestacks. Source upload: \"Industrial Smoke Stacks\"",
+   "bytes": {
+    "hi": 98148,
+    "mobile": 58060,
+    "lite": 23216
+   },
+   "optimization": "meshopt simplify null→716 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 288 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "mailbox_us",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/132c790ac74c42a0bb1a5fc7e3d43d7e",
+   "authors": [
+    "glowbox3d (Glowbox 3D)"
+   ],
+   "path": {
+    "hi": "models/mailbox_us.glb",
+    "mobile": "models/mobile/mailbox_us.glb",
+    "lite": "models/mobile/mailbox_us_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    0.257,
+    1.25,
+    0.523
+   ],
+   "pivotMin": [
+    -0.128,
+    0,
+    -0.262
+   ],
+   "tris": {
+    "hi": 518,
+    "lite": 224,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "M_Mailbox",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.257,
+     1.25,
+     0.523
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "curbside mailbox on a post. Source upload: \"Home US Mailbox 📫\"",
+   "bytes": {
+    "hi": 73328,
+    "mobile": 54540,
+    "lite": 30144
+   },
+   "optimization": "meshopt simplify null→518 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 224 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "dumpster",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/989ea7f01b924859b3484ee27103e8d9",
+   "authors": [
+    "YJ_"
+   ],
+   "path": {
+    "hi": "models/dumpster.glb",
+    "mobile": "models/mobile/dumpster.glb",
+    "lite": "models/mobile/dumpster_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    3.956,
+    1.4,
+    1.588
+   ],
+   "pivotMin": [
+    -1.978,
+    0,
+    -0.794
+   ],
+   "tris": {
+    "hi": 4325,
+    "lite": 3579,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "4Y_dumpster_tex",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "6Y_dumpster_tex",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     3.956,
+     1.4,
+     1.588
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "steel dumpster (alleys, back lots, hospital service yard). Source upload: \"dumpster\"",
+   "bytes": {
+    "hi": 523584,
+    "mobile": 464608,
+    "lite": 154508
+   },
+   "optimization": "meshopt simplify null→4325 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3579 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "hospital_bed",
+   "kind": "model",
+   "category": "hospital",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/f8c13a19e84343e7b644c19f7b9488d3",
+   "authors": [
+    "loxfear"
+   ],
+   "path": {
+    "hi": "models/hospital_bed.glb",
+    "mobile": "models/mobile/hospital_bed.glb",
+    "lite": "models/mobile/hospital_bed_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    1.347,
+    1,
+    0.888
+   ],
+   "pivotMin": [
+    -0.674,
+    0,
+    -0.444
+   ],
+   "tris": {
+    "hi": 1872,
+    "lite": 1241,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "pillow",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "lagen",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "material",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     1.347,
+     1,
+     0.888
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "hospital bed (wards, room 314). Source upload: \"Hospital Bed\"",
+   "bytes": {
+    "hi": 219780,
+    "mobile": 167240,
+    "lite": 93972
+   },
+   "optimization": "meshopt simplify null→1872 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1241 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "iv_pole",
+   "kind": "model",
+   "category": "hospital",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/c581e147fad94beb8f333b57c24024e8",
+   "authors": [
+    "c.m.a (Cécile Amstad)"
+   ],
+   "path": {
+    "hi": "models/iv_pole.glb",
+    "mobile": "models/mobile/iv_pole.glb",
+    "lite": "models/mobile/iv_pole_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    0.555,
+    1.95,
+    0.84
+   ],
+   "pivotMin": [
+    -0.278,
+    0,
+    -0.42
+   ],
+   "tris": {
+    "hi": 6225,
+    "lite": 2782,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "material0_002",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "material0_003",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "material0_001",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "material0",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.555,
+     1.95,
+     0.84
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "IV drip stand (psych ward, triage). Source upload: \"Hospital asset: IV drip and IV-pole\"",
+   "bytes": {
+    "hi": 407184,
+    "mobile": 350728,
+    "lite": 127896
+   },
+   "optimization": "meshopt simplify null→6225 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2782 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "stretcher",
+   "kind": "model",
+   "category": "hospital",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/bd69f5a963714cb2b2c08ee098a03aab",
+   "authors": [
+    "Odlab"
+   ],
+   "path": {
+    "hi": "models/stretcher.glb",
+    "mobile": "models/mobile/stretcher.glb",
+    "lite": "models/mobile/stretcher_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    1.678,
+    0.95,
+    0.803
+   ],
+   "pivotMin": [
+    -0.839,
+    0,
+    -0.401
+   ],
+   "tris": {
+    "hi": 3898,
+    "lite": 3783,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "SHD_Low",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     1.678,
+     0.95,
+     0.803
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "gurney / stretcher (the Bellman drags one; ward corridors). Source upload: \"Stretcher\"",
+   "bytes": {
+    "hi": 432176,
+    "mobile": 389472,
+    "lite": 170356
+   },
+   "optimization": "meshopt simplify null→3898 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3783 tris",
    "status": "validated",
    "quality": 3
   },
@@ -13014,6 +15024,442 @@
    "usage": "alpha-tested card atlas",
    "status": "validated",
    "quality": 4
+  },
+  {
+   "name": "crew_mara",
+   "kind": "character",
+   "category": "crew",
+   "license": "CC0 1.0",
+   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "authors": [
+    "Quaternius"
+   ],
+   "path": {
+    "hi": "models/crew_mara.glb",
+    "mobile": "models/crew_mara.glb"
+   },
+   "dims": [
+    2,
+    1.978,
+    0.879
+   ],
+   "tris": {
+    "hi": 6752
+   },
+   "textures": {
+    "hi": []
+   },
+   "materials": [
+    {
+     "name": "Skin",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Shirt",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Pants",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Belt",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Face",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Hair",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Death",
+     "duration": 2.29
+    },
+    {
+     "name": "Idle",
+     "duration": 4.17
+    },
+    {
+     "name": "Run",
+     "duration": 0.88
+    },
+    {
+     "name": "Walk",
+     "duration": 1.25
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 1.978,
+    "radius": 0.6666666666666666
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Mara (crew): Quaternius Ultimate Animated Character Pack \"Casual2_Female\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "bytes": {
+    "hi": 456228
+   },
+   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "crew_elias",
+   "kind": "character",
+   "category": "crew",
+   "license": "CC0 1.0",
+   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "authors": [
+    "Quaternius"
+   ],
+   "path": {
+    "hi": "models/crew_elias.glb",
+    "mobile": "models/crew_elias.glb"
+   },
+   "dims": [
+    2,
+    1.978,
+    0.669
+   ],
+   "tris": {
+    "hi": 4920
+   },
+   "textures": {
+    "hi": []
+   },
+   "materials": [
+    {
+     "name": "Skin",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Shirt",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Pants",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Belt",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Face",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Hair",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Death",
+     "duration": 2.29
+    },
+    {
+     "name": "Idle",
+     "duration": 4.17
+    },
+    {
+     "name": "Run",
+     "duration": 0.88
+    },
+    {
+     "name": "Walk",
+     "duration": 1.25
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 1.978,
+    "radius": 0.6666666666666666
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Elias (crew): Quaternius Ultimate Animated Character Pack \"Casual3_Male\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "bytes": {
+    "hi": 432420
+   },
+   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "crew_june",
+   "kind": "character",
+   "category": "crew",
+   "license": "CC0 1.0",
+   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "authors": [
+    "Quaternius"
+   ],
+   "path": {
+    "hi": "models/crew_june.glb",
+    "mobile": "models/crew_june.glb"
+   },
+   "dims": [
+    2,
+    1.978,
+    0.944
+   ],
+   "tris": {
+    "hi": 6624
+   },
+   "textures": {
+    "hi": []
+   },
+   "materials": [
+    {
+     "name": "Skin",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Shirt",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Pants",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Belt",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Face",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Hair",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Death",
+     "duration": 2.29
+    },
+    {
+     "name": "Idle",
+     "duration": 4.17
+    },
+    {
+     "name": "Run",
+     "duration": 0.88
+    },
+    {
+     "name": "Walk",
+     "duration": 1.25
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 1.978,
+    "radius": 0.6666666666666666
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "June (crew): Quaternius Ultimate Animated Character Pack \"Casual_Female\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "bytes": {
+    "hi": 455612
+   },
+   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "crew_tomas",
+   "kind": "character",
+   "category": "crew",
+   "license": "CC0 1.0",
+   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "authors": [
+    "Quaternius"
+   ],
+   "path": {
+    "hi": "models/crew_tomas.glb",
+    "mobile": "models/crew_tomas.glb"
+   },
+   "dims": [
+    1.943,
+    2,
+    0.768
+   ],
+   "tris": {
+    "hi": 2524
+   },
+   "textures": {
+    "hi": []
+   },
+   "materials": [
+    {
+     "name": "Skin",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Shirt",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Vest",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Pants",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Hat",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Face",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Death",
+     "duration": 2.29
+    },
+    {
+     "name": "Idle",
+     "duration": 4.17
+    },
+    {
+     "name": "Run",
+     "duration": 0.88
+    },
+    {
+     "name": "Walk",
+     "duration": 1.25
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 2,
+    "radius": 0.6476666666666667
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Tomas (crew): Quaternius Ultimate Animated Character Pack \"Worker_Male\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "bytes": {
+    "hi": 409292
+   },
+   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "status": "validated",
+   "quality": 3
   }
  ],
  "sourceMasters": [
@@ -13187,6 +15633,21 @@
    "res": "1k"
   },
   {
+   "id": "chainlink_fence",
+   "kind": "models",
+   "path": "source/models/chainlink_fence",
+   "bytes": 18030294,
+   "files": 3,
+   "formats": [
+    "json",
+    "jpg",
+    "glb"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/chainlink_fence",
+   "res": "1k"
+  },
+  {
    "id": "chemistry_set",
    "kind": "models",
    "path": "source/models/chemistry_set",
@@ -13199,6 +15660,20 @@
    ],
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/chemistry_set",
+   "res": "1k"
+  },
+  {
+   "id": "civil_pack",
+   "kind": "models",
+   "path": "source/models/civil_pack",
+   "bytes": 22619757,
+   "files": 2,
+   "formats": [
+    "json",
+    "glb"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/civil_pack",
    "res": "1k"
   },
   {
