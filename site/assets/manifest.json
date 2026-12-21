@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generated": "2026-12-20T23:05:14.324Z",
+ "generated": "2026-12-21T14:02:46.525Z",
  "counts": {
   "pbr_texture": 27,
   "hdri": 2,
-  "model": 79,
+  "model": 84,
   "foliage_atlas": 4
  },
  "errors": [],
@@ -11373,6 +11373,1002 @@
    "quality": 3
   },
   {
+   "name": "sedan_a",
+   "kind": "model",
+   "category": "vehicle",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/235872def34f43198c9c2e98ca439109",
+   "authors": [
+    "ddiaz-design (Ddiaz Design)"
+   ],
+   "path": {
+    "hi": "models/sedan_a.glb",
+    "mobile": "models/mobile/sedan_a.glb",
+    "lite": "models/mobile/sedan_a_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    2.068,
+    1.443,
+    4.723
+   ],
+   "pivotMin": [
+    -1.034,
+    0,
+    -2.388
+   ],
+   "tris": {
+    "hi": 64219,
+    "lite": 16989,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "sedan_a_badge",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "sedan_a_plate",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "sedan_a_badge",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "sedan_a_plate",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "tail",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "chrome",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "trim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glass",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "head",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "interior",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "rim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "rubber",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "paint",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "lens",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "plate",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "badge",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     2.068,
+     1.443,
+     4.723
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Marlowe Cadence (compact sedan): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: 2017 Chevrolet Cruze LTZ",
+   "bytes": {
+    "hi": 2345420,
+    "mobile": 2308316,
+    "lite": 188732
+   },
+   "optimization": "meshopt simplify null→64219 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 16989 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "sedan_b",
+   "kind": "model",
+   "category": "vehicle",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/9462b07c10244fd4a28d86846dc9e3a9",
+   "authors": [
+    "lazercar"
+   ],
+   "path": {
+    "hi": "models/sedan_b.glb",
+    "mobile": "models/mobile/sedan_b.glb",
+    "lite": "models/mobile/sedan_b_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    1.996,
+    1.423,
+    5.002
+   ],
+   "pivotMin": [
+    -0.998,
+    0,
+    -2.521
+   ],
+   "tris": {
+    "hi": 68682,
+    "lite": 17924,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "sedan_b_badge",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "sedan_b_plate",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "sedan_b_badge",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "sedan_b_plate",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "rim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "rubber",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "paint",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "trim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "chrome",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glass",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "lens",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "interior",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "tail",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "head",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "plate",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "badge",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     1.996,
+     1.423,
+     5.002
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Ostrander Meridian (mid-size sedan): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Volvo S90 Recharge (Free)",
+   "bytes": {
+    "hi": 1944780,
+    "mobile": 1906764,
+    "lite": 190124
+   },
+   "optimization": "meshopt simplify null→68682 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 17924 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "pickup",
+   "kind": "model",
+   "category": "vehicle",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/6a0be94fec824513bffe48df57d0b17a",
+   "authors": [
+    "ddiaz-design (Ddiaz Design); credited by the uploader as based on a Chevrolet model from vk.com/album-84830094_265110560"
+   ],
+   "path": {
+    "hi": "models/pickup.glb",
+    "mobile": "models/mobile/pickup.glb",
+    "lite": "models/mobile/pickup_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    2.49,
+    1.991,
+    5.885
+   ],
+   "pivotMin": [
+    -1.245,
+    0.001,
+    -2.942
+   ],
+   "tris": {
+    "hi": 63345,
+    "lite": 15932,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "pickup_badge",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "pickup_plate",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "pickup_badge",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "pickup_plate",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "paint",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "chrome",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "trim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "interior",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glass",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "rim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "head",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "tail",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "lens",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "rubber",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "plate",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "badge",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     2.49,
+     1.991,
+     5.885
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Kessler Hauler 1500 (full-size crew-cab pickup): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: 2020 Chevrolet Silverado 1500 RST",
+   "bytes": {
+    "hi": 2134016,
+    "mobile": 2098288,
+    "lite": 234816
+   },
+   "optimization": "meshopt simplify null→63345 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 15932 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "minivan",
+   "kind": "model",
+   "category": "vehicle",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/33fd5ed6b6df45ee979a726d553d9fcf",
+   "authors": [
+    "Doz3"
+   ],
+   "path": {
+    "hi": "models/minivan.glb",
+    "mobile": "models/mobile/minivan.glb",
+    "lite": "models/mobile/minivan_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    2.283,
+    1.802,
+    5.085
+   ],
+   "pivotMin": [
+    -1.143,
+    0.001,
+    -2.543
+   ],
+   "tris": {
+    "hi": 69226,
+    "lite": 19568,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "minivan_badge",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "minivan_plate",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "minivan_badge",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "minivan_plate",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "head",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "tail",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "interior",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "trim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glass",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "chrome",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "lens",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "rim",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "paint",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "rubber",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "plate",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "badge",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     2.283,
+     1.802,
+     5.085
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Tremont Homestead (minivan): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Toyota Sienna 2016",
+   "bytes": {
+    "hi": 2428308,
+    "mobile": 2390516,
+    "lite": 253728
+   },
+   "optimization": "meshopt simplify null→69226 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19568 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "police",
+   "kind": "model",
+   "category": "vehicle",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/3c00056ec42b4552804fe5f4e5af768f",
+   "authors": [
+    "GrantLarcenie"
+   ],
+   "path": {
+    "hi": "models/police.glb",
+    "mobile": "models/mobile/police.glb",
+    "lite": "models/mobile/police_lite.glb",
+    "lod1": null
+   },
+   "dims": [
+    2.221,
+    1.708,
+    5.05
+   ],
+   "pivotMin": [
+    -1.111,
+    0,
+    -2.525
+   ],
+   "tris": {
+    "hi": 69541,
+    "lite": 17009,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "police_badge",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "police_plate",
+      "mime": "image/png",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "police_detail_color",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "police_detail_mr",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "police_paint_color",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "police_decal_color",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "police_badge",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "police_plate",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "police_detail_color",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "police_detail_mr",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "police_paint_color",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "police_decal_color",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "interior",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "detail",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "tail",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "head",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "lightbar_r",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glass",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "paint",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "decal",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "rubber",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "plate",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "badge",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     2.221,
+     1.708,
+     5.05
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Kessler Sentinel PI — Ashbourne Police (interceptor utility): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Police car SUV (Ford Police Interceptor Utility)",
+   "bytes": {
+    "hi": 3344568,
+    "mobile": 3191184,
+    "lite": 347560
+   },
+   "optimization": "meshopt simplify null→69541 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 17009 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
    "name": "tree_conifer",
    "kind": "model",
    "category": "forest",
@@ -12063,6 +13059,20 @@
    "res": "1k"
   },
   {
+   "id": "crossover",
+   "kind": "models",
+   "path": "source/models/crossover",
+   "bytes": 16553010,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/crossover",
+   "res": "1k"
+  },
+  {
    "id": "dead_tree_trunk_02",
    "kind": "models",
    "path": "source/models/dead_tree_trunk_02",
@@ -12258,6 +13268,20 @@
    "res": "1k"
   },
   {
+   "id": "minivan",
+   "kind": "models",
+   "path": "source/models/minivan",
+   "bytes": 40907120,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/minivan",
+   "res": "1k"
+  },
+  {
    "id": "modular_fire_escape",
    "kind": "models",
    "path": "source/models/modular_fire_escape",
@@ -12356,6 +13380,20 @@
    "res": "1k"
   },
   {
+   "id": "pickup",
+   "kind": "models",
+   "path": "source/models/pickup",
+   "bytes": 31543082,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/pickup",
+   "res": "1k"
+  },
+  {
    "id": "pine_roots",
    "kind": "models",
    "path": "source/models/pine_roots",
@@ -12389,6 +13427,20 @@
    "source": "https://polyhaven.com/a/pine_sapling_small",
    "res": "1k",
    "polycount": 398144
+  },
+  {
+   "id": "police",
+   "kind": "models",
+   "path": "source/models/police",
+   "bytes": 13471109,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/police",
+   "res": "1k"
   },
   {
    "id": "rock_moss_set_02",
@@ -12440,6 +13492,34 @@
    "polycount": 225261
   },
   {
+   "id": "school_bus",
+   "kind": "models",
+   "path": "source/models/school_bus",
+   "bytes": 5823943,
+   "files": 2,
+   "formats": [
+    "json",
+    "glb"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/school_bus",
+   "res": "1k"
+  },
+  {
+   "id": "school_bus_b",
+   "kind": "models",
+   "path": "source/models/school_bus_b",
+   "bytes": 4888126,
+   "files": 2,
+   "formats": [
+    "json",
+    "glb"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/school_bus_b",
+   "res": "1k"
+  },
+  {
    "id": "security_camera_01",
    "kind": "models",
    "path": "source/models/security_camera_01",
@@ -12452,6 +13532,48 @@
    ],
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/security_camera_01",
+   "res": "1k"
+  },
+  {
+   "id": "sedan_a",
+   "kind": "models",
+   "path": "source/models/sedan_a",
+   "bytes": 14461048,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/sedan_a",
+   "res": "1k"
+  },
+  {
+   "id": "sedan_b",
+   "kind": "models",
+   "path": "source/models/sedan_b",
+   "bytes": 171596508,
+   "files": 2,
+   "formats": [
+    "json",
+    "glb"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/sedan_b",
+   "res": "1k"
+  },
+  {
+   "id": "sedan_b_old_rip",
+   "kind": "models",
+   "path": "source/models/sedan_b_old_rip",
+   "bytes": 17353170,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/sedan_b_old_rip",
    "res": "1k"
   },
   {
