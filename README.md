@@ -1,2 +1,3 @@
-# the-hollow-play
-The Hollow - browser build
+# The Hollow
+
+Play: https://dogcatbirdlol.github.io/the-hollow-play/
