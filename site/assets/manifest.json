@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-21T14:02:46.525Z",
+ "generated": "2026-12-21T15:22:45.326Z",
  "counts": {
   "pbr_texture": 27,
   "hdri": 2,
@@ -12372,11 +12372,10 @@
    "name": "tree_conifer",
    "kind": "model",
    "category": "forest",
-   "license": "CC0 1.0",
-   "source": "https://polyhaven.com/a/fir_tree_01 (trunks, bark) + https://ambientcg.com/view?id=LeafSet019 (frond cards) + fir_tree_01 twig sprigs",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7",
    "authors": [
-    "Poly Haven",
-    "ambientCG"
+    "lolipop_1707"
    ],
    "path": {
     "hi": "models/tree_conifer.glb",
@@ -12389,89 +12388,153 @@
     "conifer_c"
    ],
    "dims": [
-    6.522,
-    22.132,
-    6.602
+    12.409,
+    22,
+    12.613
    ],
    "pivotMin": [
-    -3.183,
-    -3.832,
-    -3.498
+    -6.204,
+    0,
+    -6.307
    ],
    "tris": {
-    "hi": 12562,
-    "lod1": 1618
+    "hi": 17880,
+    "lod1": 8788
    },
    "textures": {
     "hi": [
      {
-      "name": "fir_tree_01_trunk_a_diff_1k.jpg",
-      "mime": "image/jpeg",
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
       "size": [
        1024,
        1024
       ]
      },
      {
-      "name": "fir_tree_01_trunk_a_nor_gl_1k.jpg",
-      "mime": "image/jpeg",
+      "name": "",
+      "mime": "image/png",
       "size": [
        1024,
        1024
       ]
      },
      {
-      "name": "fir_tree_01_trunk_a_arm_1k.jpg",
-      "mime": "image/jpeg",
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
       "size": [
        512,
        512
       ]
      },
      {
-      "name": "conifer_color_1k.png",
+      "name": "",
       "mime": "image/png",
       "size": [
-       1024,
-       1024
+       512,
+       512
       ]
      },
      {
-      "name": "conifer_normal_1k.png",
+      "name": "",
       "mime": "image/png",
       "size": [
-       1024,
-       1024
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       256,
+       256
       ]
      }
     ],
     "mobile": [
      {
-      "name": "fir_tree_01_trunk_a_diff_1k.jpg",
-      "mime": "image/jpeg",
+      "name": "",
+      "mime": "image/png",
       "size": [
        256,
-       256
+       512
       ]
      },
      {
-      "name": "fir_tree_01_trunk_a_nor_gl_1k.jpg",
-      "mime": "image/jpeg",
+      "name": "",
+      "mime": "image/png",
       "size": [
        256,
-       256
+       512
       ]
      },
      {
-      "name": "fir_tree_01_trunk_a_arm_1k.jpg",
-      "mime": "image/jpeg",
-      "size": [
-       256,
-       256
-      ]
-     },
-     {
-      "name": "conifer_color_1k.png",
+      "name": "",
       "mime": "image/png",
       "size": [
        512,
@@ -12479,29 +12542,109 @@
       ]
      },
      {
-      "name": "conifer_normal_1k.png",
+      "name": "",
       "mime": "image/png",
       "size": [
        512,
        512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       256,
+       256
       ]
      }
     ]
    },
    "materials": [
     {
-     "name": "bark",
-     "baseColor": true,
-     "normal": true,
-     "roughMetal": true,
-     "ao": true,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "needles",
+     "name": "Bark_Mat",
      "baseColor": true,
      "normal": true,
      "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Brunches_Mat",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
      "ao": false,
      "alpha": "MASK"
     }
@@ -12517,11 +12660,11 @@
    ],
    "usage": "conifers: forest, prologue treeline, Ashbourne yards and edges",
    "bytes": {
-    "hi": 3092816,
-    "mobile": 622380,
-    "lod1": 622380
+    "hi": 7662608,
+    "mobile": 3189612,
+    "lod1": 2693440
    },
-   "optimization": "real trunks meshopt-simplified (≈84 k → 1.8 k / 260 tris); 4–7 M modelled needles replaced by ≈160 bent frond cards (LOD1 ≈40); meshopt compression; foliage PNG alpha 1K/512, bark 1K/256",
+   "optimization": "artist LODs used directly (LOD1 hi, LOD1 mobile, LOD2 far); branch cards alpha-tested; textures resized 1K/512",
    "status": "validated",
    "quality": 4
   },
