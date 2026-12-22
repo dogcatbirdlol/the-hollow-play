@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-21T21:56:46.462Z",
+ "generated": "2026-12-21T23:20:01.623Z",
  "counts": {
   "pbr_texture": 27,
   "hdri": 2,
@@ -1258,7 +1258,8 @@
     "hi": "models/metal_trash_can.glb",
     "mobile": "models/mobile/metal_trash_can.glb",
     "lite": "models/mobile/metal_trash_can_lite.glb",
-    "lod1": "models/metal_trash_can_lod1.glb"
+    "lod1": "models/metal_trash_can_lod1.glb",
+    "far": null
    },
    "dims": [
     1.777,
@@ -1273,6 +1274,7 @@
    "tris": {
     "hi": 3718,
     "lite": 932,
+    "far": null,
     "lod1": 846,
     "source": 13960
    },
@@ -1433,7 +1435,8 @@
     "hi": "models/wheelchair_01.glb",
     "mobile": "models/mobile/wheelchair_01.glb",
     "lite": "models/mobile/wheelchair_01_lite.glb",
-    "lod1": "models/wheelchair_01_lod1.glb"
+    "lod1": "models/wheelchair_01_lod1.glb",
+    "far": "models/mobile/wheelchair_01_far.glb"
    },
    "dims": [
     0.824,
@@ -1448,6 +1451,7 @@
    "tris": {
     "hi": 5539,
     "lite": 1928,
+    "far": 385,
     "lod1": 2150,
     "source": 40252
    },
@@ -1552,7 +1556,8 @@
     "hi": "models/street_lamp_02.glb",
     "mobile": "models/mobile/street_lamp_02.glb",
     "lite": "models/mobile/street_lamp_02_lite.glb",
-    "lod1": "models/street_lamp_02_lod1.glb"
+    "lod1": "models/street_lamp_02_lod1.glb",
+    "far": null
    },
    "dims": [
     0.385,
@@ -1567,6 +1572,7 @@
    "tris": {
     "hi": 2998,
     "lite": 751,
+    "far": null,
     "lod1": 752,
     "source": 20338
    },
@@ -1679,7 +1685,8 @@
     "hi": "models/trashbag.glb",
     "mobile": "models/mobile/trashbag.glb",
     "lite": "models/mobile/trashbag_lite.glb",
-    "lod1": "models/trashbag_lod1.glb"
+    "lod1": "models/trashbag_lod1.glb",
+    "far": null
    },
    "dims": [
     0.528,
@@ -1694,6 +1701,7 @@
    "tris": {
     "hi": 2426,
     "lite": 606,
+    "far": null,
     "lod1": 404,
     "source": 4482
    },
@@ -1798,7 +1806,8 @@
     "hi": "models/old_tyre.glb",
     "mobile": "models/mobile/old_tyre.glb",
     "lite": "models/mobile/old_tyre_lite.glb",
-    "lod1": "models/old_tyre_lod1.glb"
+    "lod1": "models/old_tyre_lod1.glb",
+    "far": null
    },
    "dims": [
     0.6,
@@ -1813,6 +1822,7 @@
    "tris": {
     "hi": 1200,
     "lite": 424,
+    "far": null,
     "lod1": 402,
     "source": 2880
    },
@@ -1917,7 +1927,8 @@
     "hi": "models/utility_box_01.glb",
     "mobile": "models/mobile/utility_box_01.glb",
     "lite": "models/mobile/utility_box_01_lite.glb",
-    "lod1": "models/utility_box_01_lod1.glb"
+    "lod1": "models/utility_box_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.518,
@@ -1932,6 +1943,7 @@
    "tris": {
     "hi": 1200,
     "lite": 399,
+    "far": null,
     "lod1": 398,
     "source": 4404
    },
@@ -2036,7 +2048,8 @@
     "hi": "models/water_manhole_cover.glb",
     "mobile": "models/mobile/water_manhole_cover.glb",
     "lite": "models/mobile/water_manhole_cover_lite.glb",
-    "lod1": "models/water_manhole_cover_lod1.glb"
+    "lod1": "models/water_manhole_cover_lod1.glb",
+    "far": null
    },
    "dims": [
     0.691,
@@ -2051,6 +2064,7 @@
    "tris": {
     "hi": 1419,
     "lite": 910,
+    "far": null,
     "lod1": 930,
     "source": 6301
    },
@@ -2155,7 +2169,8 @@
     "hi": "models/cardboard_box_01.glb",
     "mobile": "models/mobile/cardboard_box_01.glb",
     "lite": "models/mobile/cardboard_box_01_lite.glb",
-    "lod1": "models/cardboard_box_01_lod1.glb"
+    "lod1": "models/cardboard_box_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.385,
@@ -2170,6 +2185,7 @@
    "tris": {
     "hi": 1080,
     "lite": 270,
+    "far": null,
     "lod1": 200,
     "source": 16952
    },
@@ -2274,7 +2290,8 @@
     "hi": "models/wooden_crate_01.glb",
     "mobile": "models/mobile/wooden_crate_01.glb",
     "lite": "models/mobile/wooden_crate_01_lite.glb",
-    "lod1": "models/wooden_crate_01_lod1.glb"
+    "lod1": "models/wooden_crate_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.824,
@@ -2289,6 +2306,7 @@
    "tris": {
     "hi": 1394,
     "lite": 422,
+    "far": null,
     "lod1": 460,
     "source": 6576
    },
@@ -2393,7 +2411,8 @@
     "hi": "models/exterior_aircon_unit.glb",
     "mobile": "models/mobile/exterior_aircon_unit.glb",
     "lite": "models/mobile/exterior_aircon_unit_lite.glb",
-    "lod1": "models/exterior_aircon_unit_lod1.glb"
+    "lod1": "models/exterior_aircon_unit_lod1.glb",
+    "far": "models/mobile/exterior_aircon_unit_far.glb"
    },
    "dims": [
     1.796,
@@ -2408,6 +2427,7 @@
    "tris": {
     "hi": 4640,
     "lite": 1234,
+    "far": 410,
     "lod1": 1710,
     "source": 18986
    },
@@ -2680,7 +2700,8 @@
     "hi": "models/covered_car.glb",
     "mobile": "models/mobile/covered_car.glb",
     "lite": "models/mobile/covered_car_lite.glb",
-    "lod1": "models/covered_car_lod1.glb"
+    "lod1": "models/covered_car_lod1.glb",
+    "far": "models/mobile/covered_car_far.glb"
    },
    "dims": [
     1.788,
@@ -2695,6 +2716,7 @@
    "tris": {
     "hi": 3324,
     "lite": 1680,
+    "far": 371,
     "lod1": 1712,
     "source": 12592
    },
@@ -2799,7 +2821,8 @@
     "hi": "models/concrete_road_barrier.glb",
     "mobile": "models/mobile/concrete_road_barrier.glb",
     "lite": "models/mobile/concrete_road_barrier_lite.glb",
-    "lod1": "models/concrete_road_barrier_lod1.glb"
+    "lod1": "models/concrete_road_barrier_lod1.glb",
+    "far": null
    },
    "dims": [
     1.544,
@@ -2814,6 +2837,7 @@
    "tris": {
     "hi": 1500,
     "lite": 370,
+    "far": null,
     "lod1": 372,
     "source": 60928
    },
@@ -2918,7 +2942,8 @@
     "hi": "models/fire_hydrant.glb",
     "mobile": "models/mobile/fire_hydrant.glb",
     "lite": "models/mobile/fire_hydrant_lite.glb",
-    "lod1": "models/fire_hydrant_lod1.glb"
+    "lod1": "models/fire_hydrant_lod1.glb",
+    "far": "models/mobile/fire_hydrant_far.glb"
    },
    "dims": [
     0.873,
@@ -2933,6 +2958,7 @@
    "tris": {
     "hi": 6080,
     "lite": 1520,
+    "far": 380,
     "lod1": 1728,
     "source": 86316
    },
@@ -3093,7 +3119,8 @@
     "hi": "models/old_bed_frame.glb",
     "mobile": "models/mobile/old_bed_frame.glb",
     "lite": "models/mobile/old_bed_frame_lite.glb",
-    "lod1": "models/old_bed_frame_lod1.glb"
+    "lod1": "models/old_bed_frame_lod1.glb",
+    "far": null
    },
    "dims": [
     0.905,
@@ -3108,6 +3135,7 @@
    "tris": {
     "hi": 3498,
     "lite": 903,
+    "far": null,
     "lod1": 1231,
     "source": 49990
    },
@@ -3212,7 +3240,8 @@
     "hi": "models/metal_office_desk.glb",
     "mobile": "models/mobile/metal_office_desk.glb",
     "lite": "models/mobile/metal_office_desk_lite.glb",
-    "lod1": "models/metal_office_desk_lod1.glb"
+    "lod1": "models/metal_office_desk_lod1.glb",
+    "far": null
    },
    "dims": [
     2,
@@ -3227,6 +3256,7 @@
    "tris": {
     "hi": 1499,
     "lite": 756,
+    "far": null,
     "lod1": 756,
     "source": 6898
    },
@@ -3331,7 +3361,8 @@
     "hi": "models/drawer_cabinet.glb",
     "mobile": "models/mobile/drawer_cabinet.glb",
     "lite": "models/mobile/drawer_cabinet_lite.glb",
-    "lod1": "models/drawer_cabinet_lod1.glb"
+    "lod1": "models/drawer_cabinet_lod1.glb",
+    "far": "models/mobile/drawer_cabinet_far.glb"
    },
    "dims": [
     1.139,
@@ -3346,6 +3377,7 @@
    "tris": {
     "hi": 4673,
     "lite": 2889,
+    "far": 480,
     "lod1": 4512,
     "source": 26406
    },
@@ -3450,7 +3482,8 @@
     "hi": "models/medical_box.glb",
     "mobile": "models/mobile/medical_box.glb",
     "lite": "models/mobile/medical_box_lite.glb",
-    "lod1": "models/medical_box_lod1.glb"
+    "lod1": "models/medical_box_lod1.glb",
+    "far": null
    },
    "dims": [
     0.525,
@@ -3465,6 +3498,7 @@
    "tris": {
     "hi": 759,
     "lite": 404,
+    "far": null,
     "lod1": 446,
     "source": 3718
    },
@@ -3569,7 +3603,8 @@
     "hi": "models/steel_frame_shelves_01.glb",
     "mobile": "models/mobile/steel_frame_shelves_01.glb",
     "lite": "models/mobile/steel_frame_shelves_01_lite.glb",
-    "lod1": "models/steel_frame_shelves_01_lod1.glb"
+    "lod1": "models/steel_frame_shelves_01_lod1.glb",
+    "far": null
    },
    "dims": [
     1.097,
@@ -3584,6 +3619,7 @@
    "tris": {
     "hi": 1500,
     "lite": 510,
+    "far": null,
     "lod1": 516,
     "source": 4348
    },
@@ -3688,7 +3724,8 @@
     "hi": "models/mounted_fluorescent_lights.glb",
     "mobile": "models/mobile/mounted_fluorescent_lights.glb",
     "lite": "models/mobile/mounted_fluorescent_lights_lite.glb",
-    "lod1": "models/mounted_fluorescent_lights_lod1.glb"
+    "lod1": "models/mounted_fluorescent_lights_lod1.glb",
+    "far": "models/mobile/mounted_fluorescent_lights_far.glb"
    },
    "dims": [
     0.912,
@@ -3703,6 +3740,7 @@
    "tris": {
     "hi": 2148,
     "lite": 1297,
+    "far": 365,
     "lod1": 1387,
     "source": 17820
    },
@@ -3831,7 +3869,8 @@
     "hi": "models/vintage_crutches_01.glb",
     "mobile": "models/mobile/vintage_crutches_01.glb",
     "lite": "models/mobile/vintage_crutches_01_lite.glb",
-    "lod1": "models/vintage_crutches_01_lod1.glb"
+    "lod1": "models/vintage_crutches_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.383,
@@ -3846,6 +3885,7 @@
    "tris": {
     "hi": 999,
     "lite": 248,
+    "far": null,
     "lod1": 250,
     "source": 10628
    },
@@ -3950,7 +3990,8 @@
     "hi": "models/WetFloorSign_01.glb",
     "mobile": "models/mobile/WetFloorSign_01.glb",
     "lite": "models/mobile/WetFloorSign_01_lite.glb",
-    "lod1": "models/WetFloorSign_01_lod1.glb"
+    "lod1": "models/WetFloorSign_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.3,
@@ -3965,6 +4006,7 @@
    "tris": {
     "hi": 228,
     "lite": 150,
+    "far": null,
     "lod1": 122,
     "source": 228
    },
@@ -4069,7 +4111,8 @@
     "hi": "models/clipboard.glb",
     "mobile": "models/mobile/clipboard.glb",
     "lite": "models/mobile/clipboard_lite.glb",
-    "lod1": "models/clipboard_lod1.glb"
+    "lod1": "models/clipboard_lod1.glb",
+    "far": null
    },
    "dims": [
     0.228,
@@ -4084,6 +4127,7 @@
    "tris": {
     "hi": 716,
     "lite": 544,
+    "far": null,
     "lod1": 536,
     "source": 6176
    },
@@ -4188,7 +4232,8 @@
     "hi": "models/Television_01.glb",
     "mobile": "models/mobile/Television_01.glb",
     "lite": "models/mobile/Television_01_lite.glb",
-    "lod1": "models/Television_01_lod1.glb"
+    "lod1": "models/Television_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.6,
@@ -4203,6 +4248,7 @@
    "tris": {
     "hi": 1500,
     "lite": 390,
+    "far": null,
     "lod1": 411,
     "source": 1918
    },
@@ -4307,7 +4353,8 @@
     "hi": "models/caged_hanging_light.glb",
     "mobile": "models/mobile/caged_hanging_light.glb",
     "lite": "models/mobile/caged_hanging_light_lite.glb",
-    "lod1": "models/caged_hanging_light_lod1.glb"
+    "lod1": "models/caged_hanging_light_lod1.glb",
+    "far": "models/mobile/caged_hanging_light_far.glb"
    },
    "dims": [
     1.162,
@@ -4322,6 +4369,7 @@
    "tris": {
     "hi": 2972,
     "lite": 1619,
+    "far": 369,
     "lod1": 1538,
     "source": 22893
    },
@@ -4442,7 +4490,8 @@
     "hi": "models/industrial_wall_lamp.glb",
     "mobile": "models/mobile/industrial_wall_lamp.glb",
     "lite": "models/mobile/industrial_wall_lamp_lite.glb",
-    "lod1": "models/industrial_wall_lamp_lod1.glb"
+    "lod1": "models/industrial_wall_lamp_lod1.glb",
+    "far": null
    },
    "dims": [
     0.273,
@@ -4457,6 +4506,7 @@
    "tris": {
     "hi": 2046,
     "lite": 578,
+    "far": null,
     "lod1": 552,
     "source": 4446
    },
@@ -4634,7 +4684,8 @@
     "hi": "models/power_box_01.glb",
     "mobile": "models/mobile/power_box_01.glb",
     "lite": "models/mobile/power_box_01_lite.glb",
-    "lod1": "models/power_box_01_lod1.glb"
+    "lod1": "models/power_box_01_lod1.glb",
+    "far": "models/mobile/power_box_01_far.glb"
    },
    "dims": [
     0.461,
@@ -4649,6 +4700,7 @@
    "tris": {
     "hi": 4636,
     "lite": 3963,
+    "far": 552,
     "lod1": 3989,
     "source": 21272
    },
@@ -4753,7 +4805,8 @@
     "hi": "models/modular_industrial_pipes_01.glb",
     "mobile": "models/mobile/modular_industrial_pipes_01.glb",
     "lite": "models/mobile/modular_industrial_pipes_01_lite.glb",
-    "lod1": "models/modular_industrial_pipes_01_lod1.glb"
+    "lod1": "models/modular_industrial_pipes_01_lod1.glb",
+    "far": "models/mobile/modular_industrial_pipes_01_far.glb"
    },
    "dims": [
     1.403,
@@ -4768,6 +4821,7 @@
    "tris": {
     "hi": 7000,
     "lite": 4658,
+    "far": 822,
     "lod1": 4706,
     "source": 12340
    },
@@ -4928,7 +4982,8 @@
     "hi": "models/metal_jerrycan.glb",
     "mobile": "models/mobile/metal_jerrycan.glb",
     "lite": "models/mobile/metal_jerrycan_lite.glb",
-    "lod1": "models/metal_jerrycan_lod1.glb"
+    "lod1": "models/metal_jerrycan_lod1.glb",
+    "far": null
    },
    "dims": [
     0.349,
@@ -4943,6 +4998,7 @@
    "tris": {
     "hi": 1500,
     "lite": 374,
+    "far": null,
     "lod1": 374,
     "source": 20022
    },
@@ -5047,7 +5103,8 @@
     "hi": "models/propane_tank.glb",
     "mobile": "models/mobile/propane_tank.glb",
     "lite": "models/mobile/propane_tank_lite.glb",
-    "lod1": "models/propane_tank_lod1.glb"
+    "lod1": "models/propane_tank_lod1.glb",
+    "far": null
    },
    "dims": [
     0.337,
@@ -5062,6 +5119,7 @@
    "tris": {
     "hi": 2325,
     "lite": 936,
+    "far": null,
     "lod1": 950,
     "source": 5238
    },
@@ -5166,7 +5224,8 @@
     "hi": "models/worn_metal_rack.glb",
     "mobile": "models/mobile/worn_metal_rack.glb",
     "lite": "models/mobile/worn_metal_rack_lite.glb",
-    "lod1": "models/worn_metal_rack_lod1.glb"
+    "lod1": "models/worn_metal_rack_lod1.glb",
+    "far": "models/mobile/worn_metal_rack_far.glb"
    },
    "dims": [
     0.915,
@@ -5181,6 +5240,7 @@
    "tris": {
     "hi": 3048,
     "lite": 3034,
+    "far": 465,
     "lod1": 3058,
     "source": 6372
    },
@@ -5285,7 +5345,8 @@
     "hi": "models/old_military_crate.glb",
     "mobile": "models/mobile/old_military_crate.glb",
     "lite": "models/mobile/old_military_crate_lite.glb",
-    "lod1": "models/old_military_crate_lod1.glb"
+    "lod1": "models/old_military_crate_lod1.glb",
+    "far": "models/mobile/old_military_crate_far.glb"
    },
    "dims": [
     1.812,
@@ -5300,6 +5361,7 @@
    "tris": {
     "hi": 2994,
     "lite": 1827,
+    "far": 385,
     "lod1": 1914,
     "source": 10476
    },
@@ -5404,7 +5466,8 @@
     "hi": "models/barrel_03.glb",
     "mobile": "models/mobile/barrel_03.glb",
     "lite": "models/mobile/barrel_03_lite.glb",
-    "lod1": "models/barrel_03_lod1.glb"
+    "lod1": "models/barrel_03_lod1.glb",
+    "far": null
    },
    "dims": [
     0.634,
@@ -5419,6 +5482,7 @@
    "tris": {
     "hi": 1473,
     "lite": 368,
+    "far": null,
     "lod1": 368,
     "source": 1473
    },
@@ -5523,7 +5587,8 @@
     "hi": "models/tree_stump_01.glb",
     "mobile": "models/mobile/tree_stump_01.glb",
     "lite": "models/mobile/tree_stump_01_lite.glb",
-    "lod1": "models/tree_stump_01_lod1.glb"
+    "lod1": "models/tree_stump_01_lod1.glb",
+    "far": null
    },
    "dims": [
     1.426,
@@ -5538,6 +5603,7 @@
    "tris": {
     "hi": 4765,
     "lite": 1191,
+    "far": null,
     "lod1": 623,
     "source": 41046
    },
@@ -5643,7 +5709,8 @@
     "hi": "models/fern_02.glb",
     "mobile": "models/mobile/fern_02.glb",
     "lite": "models/mobile/fern_02_lite.glb",
-    "lod1": "models/fern_02_lod1.glb"
+    "lod1": "models/fern_02_lod1.glb",
+    "far": null
    },
    "dims": [
     1.973,
@@ -5658,6 +5725,7 @@
    "tris": {
     "hi": 3000,
     "lite": 750,
+    "far": null,
     "lod1": 750,
     "source": 6232
    },
@@ -5762,7 +5830,8 @@
     "hi": "models/shrub_04.glb",
     "mobile": "models/mobile/shrub_04.glb",
     "lite": "models/mobile/shrub_04_lite.glb",
-    "lod1": "models/shrub_04_lod1.glb"
+    "lod1": "models/shrub_04_lod1.glb",
+    "far": null
    },
    "dims": [
     0.584,
@@ -5777,6 +5846,7 @@
    "tris": {
     "hi": 2889,
     "lite": 719,
+    "far": null,
     "lod1": 724,
     "source": 27327
    },
@@ -5881,7 +5951,8 @@
     "hi": "models/dead_tree_trunk.glb",
     "mobile": "models/mobile/dead_tree_trunk.glb",
     "lite": "models/mobile/dead_tree_trunk_lite.glb",
-    "lod1": "models/dead_tree_trunk_lod1.glb"
+    "lod1": "models/dead_tree_trunk_lod1.glb",
+    "far": null
    },
    "dims": [
     3.05,
@@ -5896,6 +5967,7 @@
    "tris": {
     "hi": 4000,
     "lite": 1000,
+    "far": null,
     "lod1": 996,
     "source": 101802
    },
@@ -6000,7 +6072,8 @@
     "hi": "models/dry_branches_medium_01.glb",
     "mobile": "models/mobile/dry_branches_medium_01.glb",
     "lite": "models/mobile/dry_branches_medium_01_lite.glb",
-    "lod1": "models/dry_branches_medium_01_lod1.glb"
+    "lod1": "models/dry_branches_medium_01_lod1.glb",
+    "far": null
    },
    "dims": [
     1.056,
@@ -6015,6 +6088,7 @@
    "tris": {
     "hi": 3535,
     "lite": 882,
+    "far": null,
     "lod1": 2683,
     "source": 16803
    },
@@ -6119,7 +6193,8 @@
     "hi": "models/rock_moss_set_01.glb",
     "mobile": "models/mobile/rock_moss_set_01.glb",
     "lite": "models/mobile/rock_moss_set_01_lite.glb",
-    "lod1": "models/rock_moss_set_01_lod1.glb"
+    "lod1": "models/rock_moss_set_01_lod1.glb",
+    "far": null
    },
    "dims": [
     8.005,
@@ -6134,6 +6209,7 @@
    "tris": {
     "hi": 4000,
     "lite": 1000,
+    "far": null,
     "lod1": 1000,
     "source": 63127
    },
@@ -6238,7 +6314,8 @@
     "hi": "models/service_pistol.glb",
     "mobile": "models/mobile/service_pistol.glb",
     "lite": "models/mobile/service_pistol_lite.glb",
-    "lod1": "models/service_pistol_lod1.glb"
+    "lod1": "models/service_pistol_lod1.glb",
+    "far": "models/mobile/service_pistol_far.glb"
    },
    "dims": [
     0.302,
@@ -6253,6 +6330,7 @@
    "tris": {
     "hi": 8774,
     "lite": 3819,
+    "far": 599,
     "lod1": 6970,
     "source": 27548
    },
@@ -6357,7 +6435,8 @@
     "hi": "models/vintage_flashlight.glb",
     "mobile": "models/mobile/vintage_flashlight.glb",
     "lite": "models/mobile/vintage_flashlight_lite.glb",
-    "lod1": "models/vintage_flashlight_lod1.glb"
+    "lod1": "models/vintage_flashlight_lod1.glb",
+    "far": null
    },
    "dims": [
     0.096,
@@ -6372,6 +6451,7 @@
    "tris": {
     "hi": 3040,
     "lite": 761,
+    "far": null,
     "lod1": 760,
     "source": 10562
    },
@@ -6484,7 +6564,8 @@
     "hi": "models/vintage_radio_transceiver.glb",
     "mobile": "models/mobile/vintage_radio_transceiver.glb",
     "lite": "models/mobile/vintage_radio_transceiver_lite.glb",
-    "lod1": "models/vintage_radio_transceiver_lod1.glb"
+    "lod1": "models/vintage_radio_transceiver_lod1.glb",
+    "far": "models/mobile/vintage_radio_transceiver_far.glb"
    },
    "dims": [
     0.564,
@@ -6499,6 +6580,7 @@
    "tris": {
     "hi": 12076,
     "lite": 6061,
+    "far": 857,
     "lod1": 9184,
     "source": 42350
    },
@@ -6659,7 +6741,8 @@
     "hi": "models/old_gas_mask.glb",
     "mobile": "models/mobile/old_gas_mask.glb",
     "lite": "models/mobile/old_gas_mask_lite.glb",
-    "lod1": "models/old_gas_mask_lod1.glb"
+    "lod1": "models/old_gas_mask_lod1.glb",
+    "far": null
    },
    "dims": [
     0.21,
@@ -6674,6 +6757,7 @@
    "tris": {
     "hi": 2656,
     "lite": 1163,
+    "far": null,
     "lod1": 1379,
     "source": 18900
    },
@@ -6778,7 +6862,8 @@
     "hi": "models/wooden_candlestick.glb",
     "mobile": "models/mobile/wooden_candlestick.glb",
     "lite": "models/mobile/wooden_candlestick_lite.glb",
-    "lod1": "models/wooden_candlestick_lod1.glb"
+    "lod1": "models/wooden_candlestick_lod1.glb",
+    "far": null
    },
    "dims": [
     0.097,
@@ -6793,6 +6878,7 @@
    "tris": {
     "hi": 2238,
     "lite": 559,
+    "far": null,
     "lod1": 1768,
     "source": 212992
    },
@@ -6897,7 +6983,8 @@
     "hi": "models/Lantern_01.glb",
     "mobile": "models/mobile/Lantern_01.glb",
     "lite": "models/mobile/Lantern_01_lite.glb",
-    "lod1": "models/Lantern_01_lod1.glb"
+    "lod1": "models/Lantern_01_lod1.glb",
+    "far": "models/mobile/Lantern_01_far.glb"
    },
    "dims": [
     0.122,
@@ -6912,6 +6999,7 @@
    "tris": {
     "hi": 4853,
     "lite": 1432,
+    "far": 412,
     "lod1": 1198,
     "source": 33902
    },
@@ -7024,7 +7112,8 @@
     "hi": "models/Rockingchair_01.glb",
     "mobile": "models/mobile/Rockingchair_01.glb",
     "lite": "models/mobile/Rockingchair_01_lite.glb",
-    "lod1": "models/Rockingchair_01_lod1.glb"
+    "lod1": "models/Rockingchair_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.708,
@@ -7039,6 +7128,7 @@
    "tris": {
     "hi": 2498,
     "lite": 1020,
+    "far": null,
     "lod1": 1120,
     "source": 11866
    },
@@ -7143,7 +7233,8 @@
     "hi": "models/painted_wooden_chair_01.glb",
     "mobile": "models/mobile/painted_wooden_chair_01.glb",
     "lite": "models/mobile/painted_wooden_chair_01_lite.glb",
-    "lod1": "models/painted_wooden_chair_01_lod1.glb"
+    "lod1": "models/painted_wooden_chair_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.432,
@@ -7158,6 +7249,7 @@
    "tris": {
     "hi": 724,
     "lite": 360,
+    "far": null,
     "lod1": 358,
     "source": 724
    },
@@ -7262,7 +7354,8 @@
     "hi": "models/security_light.glb",
     "mobile": "models/mobile/security_light.glb",
     "lite": "models/mobile/security_light_lite.glb",
-    "lod1": "models/security_light_lod1.glb"
+    "lod1": "models/security_light_lod1.glb",
+    "far": null
    },
    "dims": [
     0.323,
@@ -7277,6 +7370,7 @@
    "tris": {
     "hi": 2746,
     "lite": 761,
+    "far": null,
     "lod1": 769,
     "source": 4668
    },
@@ -7389,7 +7483,8 @@
     "hi": "models/wooden_bookshelf_worn.glb",
     "mobile": "models/mobile/wooden_bookshelf_worn.glb",
     "lite": "models/mobile/wooden_bookshelf_worn_lite.glb",
-    "lod1": "models/wooden_bookshelf_worn_lod1.glb"
+    "lod1": "models/wooden_bookshelf_worn_lod1.glb",
+    "far": null
    },
    "dims": [
     1.374,
@@ -7404,6 +7499,7 @@
    "tris": {
     "hi": 2500,
     "lite": 625,
+    "far": null,
     "lod1": 625,
     "source": 10106
    },
@@ -7508,7 +7604,8 @@
     "hi": "models/portable_generator.glb",
     "mobile": "models/mobile/portable_generator.glb",
     "lite": "models/mobile/portable_generator_lite.glb",
-    "lod1": "models/portable_generator_lod1.glb"
+    "lod1": "models/portable_generator_lod1.glb",
+    "far": "models/mobile/portable_generator_far.glb"
    },
    "dims": [
     0.817,
@@ -7523,6 +7620,7 @@
    "tris": {
     "hi": 9213,
     "lite": 4607,
+    "far": 659,
     "lod1": 4658,
     "source": 26419
    },
@@ -7652,7 +7750,8 @@
     "hi": "models/metal_tool_chest.glb",
     "mobile": "models/mobile/metal_tool_chest.glb",
     "lite": "models/mobile/metal_tool_chest_lite.glb",
-    "lod1": "models/metal_tool_chest_lod1.glb"
+    "lod1": "models/metal_tool_chest_lod1.glb",
+    "far": "models/mobile/metal_tool_chest_far.glb"
    },
    "dims": [
     0.684,
@@ -7667,6 +7766,7 @@
    "tris": {
     "hi": 2817,
     "lite": 2309,
+    "far": 377,
     "lod1": 2287,
     "source": 13360
    },
@@ -7771,7 +7871,8 @@
     "hi": "models/industrial_storage_cart.glb",
     "mobile": "models/mobile/industrial_storage_cart.glb",
     "lite": "models/mobile/industrial_storage_cart_lite.glb",
-    "lod1": "models/industrial_storage_cart_lod1.glb"
+    "lod1": "models/industrial_storage_cart_lod1.glb",
+    "far": "models/mobile/industrial_storage_cart_far.glb"
    },
    "dims": [
     1.602,
@@ -7786,6 +7887,7 @@
    "tris": {
     "hi": 6726,
     "lite": 6139,
+    "far": 786,
     "lod1": 6191,
     "source": 18902
    },
@@ -7890,7 +7992,8 @@
     "hi": "models/painted_wooden_bench.glb",
     "mobile": "models/mobile/painted_wooden_bench.glb",
     "lite": "models/mobile/painted_wooden_bench_lite.glb",
-    "lod1": "models/painted_wooden_bench_lod1.glb"
+    "lod1": "models/painted_wooden_bench_lod1.glb",
+    "far": null
    },
    "dims": [
     1.165,
@@ -7905,6 +8008,7 @@
    "tris": {
     "hi": 630,
     "lite": 178,
+    "far": null,
     "lod1": 374,
     "source": 630
    },
@@ -8009,7 +8113,8 @@
     "hi": "models/CashRegister_01.glb",
     "mobile": "models/mobile/CashRegister_01.glb",
     "lite": "models/mobile/CashRegister_01_lite.glb",
-    "lod1": "models/CashRegister_01_lod1.glb"
+    "lod1": "models/CashRegister_01_lod1.glb",
+    "far": "models/mobile/CashRegister_01_far.glb"
    },
    "dims": [
     0.598,
@@ -8024,6 +8129,7 @@
    "tris": {
     "hi": 3151,
     "lite": 1788,
+    "far": 380,
     "lod1": 1914,
     "source": 9927
    },
@@ -8168,7 +8274,8 @@
     "hi": "models/CoffeeCart_01.glb",
     "mobile": "models/mobile/CoffeeCart_01.glb",
     "lite": "models/mobile/CoffeeCart_01_lite.glb",
-    "lod1": "models/CoffeeCart_01_lod1.glb"
+    "lod1": "models/CoffeeCart_01_lod1.glb",
+    "far": "models/mobile/CoffeeCart_01_far.glb"
    },
    "dims": [
     2.167,
@@ -8183,6 +8290,7 @@
    "tris": {
     "hi": 6130,
     "lite": 2242,
+    "far": 334,
     "lod1": 2315,
     "source": 27659
    },
@@ -8351,7 +8459,8 @@
     "hi": "models/vintage_microwave.glb",
     "mobile": "models/mobile/vintage_microwave.glb",
     "lite": "models/mobile/vintage_microwave_lite.glb",
-    "lod1": "models/vintage_microwave_lod1.glb"
+    "lod1": "models/vintage_microwave_lod1.glb",
+    "far": null
    },
    "dims": [
     1.072,
@@ -8366,6 +8475,7 @@
    "tris": {
     "hi": 1199,
     "lite": 302,
+    "far": null,
     "lod1": 313,
     "source": 8120
    },
@@ -8478,7 +8588,8 @@
     "hi": "models/Sofa_01.glb",
     "mobile": "models/mobile/Sofa_01.glb",
     "lite": "models/mobile/Sofa_01_lite.glb",
-    "lod1": "models/Sofa_01_lod1.glb"
+    "lod1": "models/Sofa_01_lod1.glb",
+    "far": null
    },
    "dims": [
     1.57,
@@ -8493,6 +8604,7 @@
    "tris": {
     "hi": 2500,
     "lite": 625,
+    "far": null,
     "lod1": 624,
     "source": 4101
    },
@@ -8597,7 +8709,8 @@
     "hi": "models/ArmChair_01.glb",
     "mobile": "models/mobile/ArmChair_01.glb",
     "lite": "models/mobile/ArmChair_01_lite.glb",
-    "lod1": "models/ArmChair_01_lod1.glb"
+    "lod1": "models/ArmChair_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.845,
@@ -8612,6 +8725,7 @@
    "tris": {
     "hi": 2006,
     "lite": 500,
+    "far": null,
     "lod1": 499,
     "source": 5626
    },
@@ -8716,7 +8830,8 @@
     "hi": "models/painted_wooden_table.glb",
     "mobile": "models/mobile/painted_wooden_table.glb",
     "lite": "models/mobile/painted_wooden_table_lite.glb",
-    "lod1": "models/painted_wooden_table_lod1.glb"
+    "lod1": "models/painted_wooden_table_lod1.glb",
+    "far": null
    },
    "dims": [
     2.406,
@@ -8731,6 +8846,7 @@
    "tris": {
     "hi": 600,
     "lite": 150,
+    "far": null,
     "lod1": 300,
     "source": 600
    },
@@ -8835,7 +8951,8 @@
     "hi": "models/vintage_cabinet_01.glb",
     "mobile": "models/mobile/vintage_cabinet_01.glb",
     "lite": "models/mobile/vintage_cabinet_01_lite.glb",
-    "lod1": "models/vintage_cabinet_01_lod1.glb"
+    "lod1": "models/vintage_cabinet_01_lod1.glb",
+    "far": "models/mobile/vintage_cabinet_01_far.glb"
    },
    "dims": [
     2.02,
@@ -8850,6 +8967,7 @@
    "tris": {
     "hi": 2414,
     "lite": 1335,
+    "far": 389,
     "lod1": 1568,
     "source": 61096
    },
@@ -9034,7 +9152,8 @@
     "hi": "models/ClassicNightstand_01.glb",
     "mobile": "models/mobile/ClassicNightstand_01.glb",
     "lite": "models/mobile/ClassicNightstand_01_lite.glb",
-    "lod1": "models/ClassicNightstand_01_lod1.glb"
+    "lod1": "models/ClassicNightstand_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.568,
@@ -9049,6 +9168,7 @@
    "tris": {
     "hi": 1200,
     "lite": 341,
+    "far": null,
     "lod1": 349,
     "source": 2002
    },
@@ -9153,7 +9273,8 @@
     "hi": "models/metal_stool_01.glb",
     "mobile": "models/mobile/metal_stool_01.glb",
     "lite": "models/mobile/metal_stool_01_lite.glb",
-    "lod1": "models/metal_stool_01_lod1.glb"
+    "lod1": "models/metal_stool_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.35,
@@ -9168,6 +9289,7 @@
    "tris": {
     "hi": 1279,
     "lite": 316,
+    "far": null,
     "lod1": 210,
     "source": 8334
    },
@@ -9273,7 +9395,8 @@
     "hi": "models/security_camera_01.glb",
     "mobile": "models/mobile/security_camera_01.glb",
     "lite": "models/mobile/security_camera_01_lite.glb",
-    "lod1": "models/security_camera_01_lod1.glb"
+    "lod1": "models/security_camera_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.17,
@@ -9288,6 +9411,7 @@
    "tris": {
     "hi": 1454,
     "lite": 776,
+    "far": null,
     "lod1": 762,
     "source": 13571
    },
@@ -9400,7 +9524,8 @@
     "hi": "models/wall_clock.glb",
     "mobile": "models/mobile/wall_clock.glb",
     "lite": "models/mobile/wall_clock_lite.glb",
-    "lod1": "models/wall_clock_lod1.glb"
+    "lod1": "models/wall_clock_lod1.glb",
+    "far": null
    },
    "dims": [
     0.32,
@@ -9415,6 +9540,7 @@
    "tris": {
     "hi": 1120,
     "lite": 570,
+    "far": null,
     "lod1": 613,
     "source": 3658
    },
@@ -9543,7 +9669,8 @@
     "hi": "models/industrial_microscope.glb",
     "mobile": "models/mobile/industrial_microscope.glb",
     "lite": "models/mobile/industrial_microscope_lite.glb",
-    "lod1": "models/industrial_microscope_lod1.glb"
+    "lod1": "models/industrial_microscope_lod1.glb",
+    "far": "models/mobile/industrial_microscope_far.glb"
    },
    "dims": [
     0.215,
@@ -9558,6 +9685,7 @@
    "tris": {
     "hi": 6257,
     "lite": 3205,
+    "far": 471,
     "lod1": 3293,
     "source": 16598
    },
@@ -9662,7 +9790,8 @@
     "hi": "models/chemistry_set.glb",
     "mobile": "models/mobile/chemistry_set.glb",
     "lite": "models/mobile/chemistry_set_lite.glb",
-    "lod1": "models/chemistry_set_lod1.glb"
+    "lod1": "models/chemistry_set_lod1.glb",
+    "far": "models/mobile/chemistry_set_far.glb"
    },
    "dims": [
     1.078,
@@ -9677,6 +9806,7 @@
    "tris": {
     "hi": 3510,
     "lite": 1492,
+    "far": 377,
     "lod1": 1784,
     "source": 41958
    },
@@ -9789,7 +9919,8 @@
     "hi": "models/bunsen_burner.glb",
     "mobile": "models/mobile/bunsen_burner.glb",
     "lite": "models/mobile/bunsen_burner_lite.glb",
-    "lod1": "models/bunsen_burner_lod1.glb"
+    "lod1": "models/bunsen_burner_lod1.glb",
+    "far": null
    },
    "dims": [
     0.139,
@@ -9804,6 +9935,7 @@
    "tris": {
     "hi": 2028,
     "lite": 872,
+    "far": null,
     "lod1": 903,
     "source": 8434
    },
@@ -9908,7 +10040,8 @@
     "hi": "models/barrel_stove.glb",
     "mobile": "models/mobile/barrel_stove.glb",
     "lite": "models/mobile/barrel_stove_lite.glb",
-    "lod1": "models/barrel_stove_lod1.glb"
+    "lod1": "models/barrel_stove_lod1.glb",
+    "far": "models/mobile/barrel_stove_far.glb"
    },
    "dims": [
     0.59,
@@ -9923,6 +10056,7 @@
    "tris": {
     "hi": 3039,
     "lite": 1937,
+    "far": 377,
     "lod1": 1936,
     "source": 9216
    },
@@ -10027,7 +10161,8 @@
     "hi": "models/vintage_oil_lamp.glb",
     "mobile": "models/mobile/vintage_oil_lamp.glb",
     "lite": "models/mobile/vintage_oil_lamp_lite.glb",
-    "lod1": "models/vintage_oil_lamp_lod1.glb"
+    "lod1": "models/vintage_oil_lamp_lod1.glb",
+    "far": null
    },
    "dims": [
     0.22,
@@ -10042,6 +10177,7 @@
    "tris": {
     "hi": 1826,
     "lite": 461,
+    "far": null,
     "lod1": 333,
     "source": 7208
    },
@@ -10226,7 +10362,8 @@
     "hi": "models/wooden_lantern_01.glb",
     "mobile": "models/mobile/wooden_lantern_01.glb",
     "lite": "models/mobile/wooden_lantern_01_lite.glb",
-    "lod1": "models/wooden_lantern_01_lod1.glb"
+    "lod1": "models/wooden_lantern_01_lod1.glb",
+    "far": null
    },
    "dims": [
     0.221,
@@ -10241,6 +10378,7 @@
    "tris": {
     "hi": 1579,
     "lite": 858,
+    "far": null,
     "lod1": 846,
     "source": 8321
    },
@@ -10401,7 +10539,8 @@
     "hi": "models/rollershutter_door.glb",
     "mobile": "models/mobile/rollershutter_door.glb",
     "lite": "models/mobile/rollershutter_door_lite.glb",
-    "lod1": "models/rollershutter_door_lod1.glb"
+    "lod1": "models/rollershutter_door_lod1.glb",
+    "far": null
    },
    "dims": [
     3.08,
@@ -10416,6 +10555,7 @@
    "tris": {
     "hi": 798,
     "lite": 304,
+    "far": null,
     "lod1": 352,
     "source": 1104
    },
@@ -10544,7 +10684,8 @@
     "hi": "models/street_rat.glb",
     "mobile": "models/mobile/street_rat.glb",
     "lite": "models/mobile/street_rat_lite.glb",
-    "lod1": "models/street_rat_lod1.glb"
+    "lod1": "models/street_rat_lod1.glb",
+    "far": null
    },
    "dims": [
     0.032,
@@ -10559,6 +10700,7 @@
    "tris": {
     "hi": 1199,
     "lite": 313,
+    "far": null,
     "lod1": 345,
     "source": 57216
    },
@@ -10663,7 +10805,8 @@
     "hi": "models/can_rusted.glb",
     "mobile": "models/mobile/can_rusted.glb",
     "lite": "models/mobile/can_rusted_lite.glb",
-    "lod1": "models/can_rusted_lod1.glb"
+    "lod1": "models/can_rusted_lod1.glb",
+    "far": null
    },
    "dims": [
     0.125,
@@ -10678,6 +10821,7 @@
    "tris": {
     "hi": 1560,
     "lite": 390,
+    "far": null,
     "lod1": 216,
     "source": 3520
    },
@@ -10782,7 +10926,8 @@
     "hi": "models/large_iron_gate.glb",
     "mobile": "models/mobile/large_iron_gate.glb",
     "lite": "models/mobile/large_iron_gate_lite.glb",
-    "lod1": "models/large_iron_gate_lod1.glb"
+    "lod1": "models/large_iron_gate_lod1.glb",
+    "far": null
    },
    "dims": [
     2.95,
@@ -10797,6 +10942,7 @@
    "tris": {
     "hi": 4000,
     "lite": 923,
+    "far": null,
     "lod1": 983,
     "source": 38140
    },
@@ -10901,7 +11047,8 @@
     "hi": "models/hanging_industrial_lamp.glb",
     "mobile": "models/mobile/hanging_industrial_lamp.glb",
     "lite": "models/mobile/hanging_industrial_lamp_lite.glb",
-    "lod1": "models/hanging_industrial_lamp_lod1.glb"
+    "lod1": "models/hanging_industrial_lamp_lod1.glb",
+    "far": "models/mobile/hanging_industrial_lamp_far.glb"
    },
    "dims": [
     0.55,
@@ -10916,6 +11063,7 @@
    "tris": {
     "hi": 2678,
     "lite": 1360,
+    "far": 341,
     "lod1": 1374,
     "source": 9530
    },
@@ -11060,7 +11208,8 @@
     "hi": "models/gothic_statue.glb",
     "mobile": "models/mobile/gothic_statue.glb",
     "lite": "models/mobile/gothic_statue_lite.glb",
-    "lod1": "models/gothic_statue_lod1.glb"
+    "lod1": "models/gothic_statue_lod1.glb",
+    "far": "models/mobile/gothic_statue_far.glb"
    },
    "dims": [
     1.473,
@@ -11075,6 +11224,7 @@
    "tris": {
     "hi": 5120,
     "lite": 4055,
+    "far": 697,
     "lod1": 4404,
     "source": 27739
    },
@@ -11179,7 +11329,8 @@
     "hi": "models/brass_candleholders.glb",
     "mobile": "models/mobile/brass_candleholders.glb",
     "lite": "models/mobile/brass_candleholders_lite.glb",
-    "lod1": "models/brass_candleholders_lod1.glb"
+    "lod1": "models/brass_candleholders_lod1.glb",
+    "far": "models/mobile/brass_candleholders_far.glb"
    },
    "dims": [
     1.05,
@@ -11194,6 +11345,7 @@
    "tris": {
     "hi": 3225,
     "lite": 1578,
+    "far": 365,
     "lod1": 2516,
     "source": 41936
    },
@@ -11490,7 +11642,8 @@
     "hi": "models/sedan_a.glb",
     "mobile": "models/mobile/sedan_a.glb",
     "lite": "models/mobile/sedan_a_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/sedan_a_far.glb"
    },
    "dims": [
     2.068,
@@ -11505,6 +11658,7 @@
    "tris": {
     "hi": 64219,
     "lite": 18205,
+    "far": 4693,
     "source": null
    },
    "textures": {
@@ -11678,7 +11832,8 @@
     "hi": "models/sedan_b.glb",
     "mobile": "models/mobile/sedan_b.glb",
     "lite": "models/mobile/sedan_b_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/sedan_b_far.glb"
    },
    "dims": [
     1.996,
@@ -11693,6 +11848,7 @@
    "tris": {
     "hi": 68682,
     "lite": 19550,
+    "far": 3712,
     "source": null
    },
    "textures": {
@@ -11866,7 +12022,8 @@
     "hi": "models/pickup.glb",
     "mobile": "models/mobile/pickup.glb",
     "lite": "models/mobile/pickup_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/pickup_far.glb"
    },
    "dims": [
     2.49,
@@ -11881,6 +12038,7 @@
    "tris": {
     "hi": 63345,
     "lite": 17877,
+    "far": 6083,
     "source": null
    },
    "textures": {
@@ -12054,7 +12212,8 @@
     "hi": "models/minivan.glb",
     "mobile": "models/mobile/minivan.glb",
     "lite": "models/mobile/minivan_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/minivan_far.glb"
    },
    "dims": [
     2.283,
@@ -12069,6 +12228,7 @@
    "tris": {
     "hi": 69226,
     "lite": 18139,
+    "far": 4749,
     "source": null
    },
    "textures": {
@@ -12242,7 +12402,8 @@
     "hi": "models/police.glb",
     "mobile": "models/mobile/police.glb",
     "lite": "models/mobile/police_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/police_far.glb"
    },
    "dims": [
     2.221,
@@ -12257,6 +12418,7 @@
    "tris": {
     "hi": 69541,
     "lite": 19564,
+    "far": 4042,
     "source": null
    },
    "textures": {
@@ -12486,7 +12648,8 @@
     "hi": "models/school_bus.glb",
     "mobile": "models/mobile/school_bus.glb",
     "lite": "models/mobile/school_bus_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/school_bus_far.glb"
    },
    "dims": [
     3.222,
@@ -12501,6 +12664,7 @@
    "tris": {
     "hi": 11476,
     "lite": 11476,
+    "far": 2580,
     "source": 11472
    },
    "textures": {
@@ -12683,7 +12847,8 @@
     "hi": "models/chainlink_fence.glb",
     "mobile": "models/mobile/chainlink_fence.glb",
     "lite": "models/mobile/chainlink_fence_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/chainlink_fence_far.glb"
    },
    "dims": [
     1.914,
@@ -12698,6 +12863,7 @@
    "tris": {
     "hi": 4188,
     "lite": 4188,
+    "far": 750,
     "source": 4188
    },
    "textures": {
@@ -12855,7 +13021,8 @@
     "hi": "models/house_clapboard.glb",
     "mobile": "models/mobile/house_clapboard.glb",
     "lite": "models/mobile/house_clapboard_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/house_clapboard_far.glb"
    },
    "dims": [
     5.601,
@@ -12870,6 +13037,7 @@
    "tris": {
     "hi": 8955,
     "lite": 8858,
+    "far": 1354,
     "source": null
    },
    "textures": {
@@ -12971,7 +13139,8 @@
     "hi": "models/store_general.glb",
     "mobile": "models/mobile/store_general.glb",
     "lite": "models/mobile/store_general_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/store_general_far.glb"
    },
    "dims": [
     16.641,
@@ -12986,6 +13155,7 @@
    "tris": {
     "hi": 3002,
     "lite": 2810,
+    "far": 440,
     "source": null
    },
    "textures": {
@@ -13471,7 +13641,8 @@
     "hi": "models/smokestacks.glb",
     "mobile": "models/mobile/smokestacks.glb",
     "lite": "models/mobile/smokestacks_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": null
    },
    "dims": [
     11.297,
@@ -13486,6 +13657,7 @@
    "tris": {
     "hi": 716,
     "lite": 288,
+    "far": null,
     "source": null
    },
    "textures": {
@@ -13587,7 +13759,8 @@
     "hi": "models/mailbox_us.glb",
     "mobile": "models/mobile/mailbox_us.glb",
     "lite": "models/mobile/mailbox_us_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": null
    },
    "dims": [
     0.257,
@@ -13602,6 +13775,7 @@
    "tris": {
     "hi": 518,
     "lite": 224,
+    "far": null,
     "source": null
    },
    "textures": {
@@ -13703,7 +13877,8 @@
     "hi": "models/dumpster.glb",
     "mobile": "models/mobile/dumpster.glb",
     "lite": "models/mobile/dumpster_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/dumpster_far.glb"
    },
    "dims": [
     3.956,
@@ -13718,6 +13893,7 @@
    "tris": {
     "hi": 4325,
     "lite": 3579,
+    "far": 595,
     "source": null
    },
    "textures": {
@@ -13875,7 +14051,8 @@
     "hi": "models/hospital_bed.glb",
     "mobile": "models/mobile/hospital_bed.glb",
     "lite": "models/mobile/hospital_bed_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/hospital_bed_far.glb"
    },
    "dims": [
     1.347,
@@ -13890,6 +14067,7 @@
    "tris": {
     "hi": 1872,
     "lite": 1241,
+    "far": 374,
     "source": null
    },
    "textures": {
@@ -14039,7 +14217,8 @@
     "hi": "models/iv_pole.glb",
     "mobile": "models/mobile/iv_pole.glb",
     "lite": "models/mobile/iv_pole_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/iv_pole_far.glb"
    },
    "dims": [
     0.555,
@@ -14054,6 +14233,7 @@
    "tris": {
     "hi": 6225,
     "lite": 2782,
+    "far": 458,
     "source": null
    },
    "textures": {
@@ -14275,7 +14455,8 @@
     "hi": "models/stretcher.glb",
     "mobile": "models/mobile/stretcher.glb",
     "lite": "models/mobile/stretcher_lite.glb",
-    "lod1": null
+    "lod1": null,
+    "far": "models/mobile/stretcher_far.glb"
    },
    "dims": [
     1.678,
@@ -14290,6 +14471,7 @@
    "tris": {
     "hi": 3898,
     "lite": 3783,
+    "far": 566,
     "source": null
    },
    "textures": {
