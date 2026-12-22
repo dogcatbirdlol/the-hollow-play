@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generated": "2026-12-21T23:20:01.623Z",
+ "generated": "2026-12-22T00:48:01.310Z",
  "counts": {
-  "pbr_texture": 27,
+  "pbr_texture": 28,
   "hdri": 2,
-  "model": 94,
+  "model": 96,
   "foliage_atlas": 4,
   "character": 4
  },
@@ -1201,6 +1201,46 @@
    },
    "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"moss\"",
+   "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
+   "status": "validated",
+   "quality": 4
+  },
+  {
+   "name": "terrazzo",
+   "kind": "pbr_texture",
+   "category": "material",
+   "license": "CC0 1.0",
+   "source": "https://ambientcg.com/view?id=Tiles043",
+   "sourceId": "Tiles043",
+   "maps": {
+    "color": {
+     "hi": "textures/terrazzo/color_1k.jpg",
+     "mobile": "textures/terrazzo/color_512.jpg",
+     "ktx2": "textures/terrazzo/color_512.ktx2"
+    },
+    "normal": {
+     "hi": "textures/terrazzo/normal_1k.jpg",
+     "mobile": "textures/terrazzo/normal_512.jpg",
+     "ktx2": "textures/terrazzo/normal_512.ktx2"
+    },
+    "rough": {
+     "hi": "textures/terrazzo/rough_1k.jpg",
+     "mobile": "textures/terrazzo/rough_512.jpg",
+     "ktx2": "textures/terrazzo/rough_512.ktx2"
+    }
+   },
+   "textureSize": {
+    "hi": [
+     1024,
+     1024
+    ],
+    "mobile": [
+     512,
+     512
+    ]
+   },
+   "physicalSize": "≈2 m tile (ambientCG default)",
+   "usage": "PBR material slot \"terrazzo\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
    "quality": 4
@@ -14557,6 +14597,258 @@
     "lite": 170356
    },
    "optimization": "meshopt simplify null→3898 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3783 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "power_pole",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/001a960897dd46c9a6a439e5fb1167f8",
+   "authors": [
+    "tiedtke"
+   ],
+   "path": {
+    "hi": "models/power_pole.glb",
+    "mobile": "models/mobile/power_pole.glb",
+    "lite": "models/mobile/power_pole_lite.glb",
+    "lod1": null,
+    "far": "models/mobile/power_pole_far.glb"
+   },
+   "dims": [
+    3.076,
+    10.5,
+    1.36
+   ],
+   "pivotMin": [
+    -1.538,
+    0,
+    -0.68
+   ],
+   "tris": {
+    "hi": 6743,
+    "lite": 2451,
+    "far": 345,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Electrical_Powerline_MAT",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     3.076,
+     10.5,
+     1.36
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "wooden utility pole with crossarms, insulators and a transformer (wire spans cut off by tools/assets/cut_pole_wires.mjs; the game strings its own sagging wires). Source upload: \"Electrical Powerline Pole (Free Asset)\"",
+   "bytes": {
+    "hi": 442780,
+    "mobile": 421048,
+    "lite": 87456
+   },
+   "optimization": "meshopt simplify null→6743 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2451 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "street_light_pole",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/b3534b9033a24f0aad2e1f9527bd4ca8",
+   "authors": [
+    "ahmagh2e (Mehdi Shahsavan)"
+   ],
+   "path": {
+    "hi": "models/street_light_pole.glb",
+    "mobile": "models/mobile/street_light_pole.glb",
+    "lite": "models/mobile/street_light_pole_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    0.627,
+    7.2,
+    1.62
+   ],
+   "pivotMin": [
+    -0.313,
+    0,
+    -0.81
+   ],
+   "tris": {
+    "hi": 3529,
+    "lite": 882,
+    "far": null,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Scene_-_Root",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.627,
+     7.2,
+     1.62
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "wooden pole with LED street lights (Ashbourne street lighting). Source upload: \"Street light Lamp spotlight - 10MB\"",
+   "bytes": {
+    "hi": 254088,
+    "mobile": 221244,
+    "lite": 55780
+   },
+   "optimization": "meshopt simplify null→3529 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 882 tris",
    "status": "validated",
    "quality": 3
   },
