@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generated": "2026-12-22T00:48:01.310Z",
+ "generated": "2026-12-22T01:49:13.210Z",
  "counts": {
   "pbr_texture": 28,
   "hdri": 2,
-  "model": 96,
+  "model": 100,
   "foliage_atlas": 4,
   "character": 4
  },
@@ -14849,6 +14849,1998 @@
     "lite": 55780
    },
    "optimization": "meshopt simplify null→3529 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 882 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "church_gothic",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/b498941d7a704173a6ad7446bafe8679",
+   "authors": [
+    "RapidAssets"
+   ],
+   "path": {
+    "hi": "models/church_gothic.glb",
+    "mobile": "models/mobile/church_gothic.glb",
+    "lite": "models/mobile/church_gothic_lite.glb",
+    "lod1": null,
+    "far": "models/mobile/church_gothic_far.glb"
+   },
+   "dims": [
+    19.93,
+    24,
+    9.622
+   ],
+   "pivotMin": [
+    -9.965,
+    0,
+    -4.811
+   ],
+   "tris": {
+    "hi": 4058,
+    "lite": 2030,
+    "far": 359,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "tripo_material_0e13604a-9472-4147-b814-4f97c14cf9e9",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     19.93,
+     24,
+     9.622
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Gothic stone church with a spire (St. Barbara's exterior). Source upload: \"Gothic Church 3D Model [RapidAssets]\"",
+   "bytes": {
+    "hi": 325592,
+    "mobile": 283948,
+    "lite": 101760
+   },
+   "optimization": "meshopt simplify null→4058 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2030 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "water_tower_lattice",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/69811beb5b2d4c31901b3c99e1fcf219",
+   "authors": [
+    "ahmagh2e (Mehdi Shahsavan)"
+   ],
+   "path": {
+    "hi": "models/water_tower_lattice.glb",
+    "mobile": "models/mobile/water_tower_lattice.glb",
+    "lite": "models/mobile/water_tower_lattice_lite.glb",
+    "lod1": null,
+    "far": "models/mobile/water_tower_lattice_far.glb"
+   },
+   "dims": [
+    13.758,
+    30,
+    14.424
+   ],
+   "pivotMin": [
+    -6.879,
+    0,
+    -7.212
+   ],
+   "tris": {
+    "hi": 3773,
+    "lite": 3572,
+    "far": 591,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "material",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "material_1",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     13.758,
+     30,
+     14.424
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "steel water tower on lattice-braced legs (Ashbourne water tower). Source upload: \"Water Tower Water Tanker_14_MB\"",
+   "bytes": {
+    "hi": 521428,
+    "mobile": 407784,
+    "lite": 160304
+   },
+   "optimization": "meshopt simplify null→3773 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3572 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "victorian_house",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/dbb02bf8f5ed4851b05dd97a1784a1fb",
+   "authors": [
+    "greg-l (massive-graphisme)"
+   ],
+   "path": {
+    "hi": "models/victorian_house.glb",
+    "mobile": "models/mobile/victorian_house.glb",
+    "lite": "models/mobile/victorian_house_lite.glb",
+    "lod1": null,
+    "far": "models/mobile/victorian_house_far.glb"
+   },
+   "dims": [
+    7.493,
+    11.5,
+    9.084
+   ],
+   "pivotMin": [
+    -3.746,
+    0,
+    -4.542
+   ],
+   "tris": {
+    "hi": 15499,
+    "lite": 4160,
+    "far": 697,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "porche",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "outerwalls",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "corniches",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "roofingbasis",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "bowwindow",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "porch_pillars",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "pilars",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "doorsandstairs",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "archwindows",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glasses",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "chimney",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "lanternon",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "leadwindows",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "basicwindows",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "adobe",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "gutters",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "insidewoods",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "ceillings",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "insidetapestry",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "metal",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "brass",
+     "baseColor": false,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     7.493,
+     11.5,
+     9.084
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "three-storey Victorian house with a corner tower and porch (Ashbourne residential streets). Source upload: \"Victorian house\"",
+   "bytes": {
+    "hi": 3133824,
+    "mobile": 2419268,
+    "lite": 614140
+   },
+   "optimization": "meshopt simplify null→15499 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4160 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "gothic_house",
+   "kind": "model",
+   "category": "town",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/9cf92b2776064207b41055d9fecc9c36",
+   "authors": [
+    "thomas005 (Thomas Andris)"
+   ],
+   "path": {
+    "hi": "models/gothic_house.glb",
+    "mobile": "models/mobile/gothic_house.glb",
+    "lite": "models/mobile/gothic_house_lite.glb",
+    "lod1": null,
+    "far": "models/mobile/gothic_house_far.glb"
+   },
+   "dims": [
+    16.272,
+    10.393,
+    15.328
+   ],
+   "pivotMin": [
+    -8.204,
+    0,
+    -7.734
+   ],
+   "tris": {
+    "hi": 17199,
+    "lite": 4484,
+    "far": 786,
+    "source": null
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "PaletteBaseColor",
+      "mime": "image/webp",
+      "size": [
+       32,
+       4
+      ]
+     },
+     {
+      "name": "PaletteMetallicRoughness",
+      "mime": "image/webp",
+      "size": [
+       32,
+       4
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       128
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/webp",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "PaletteBaseColor",
+      "mime": "image/webp",
+      "size": [
+       32,
+       4
+      ]
+     },
+     {
+      "name": "PaletteMetallicRoughness",
+      "mime": "image/jpeg",
+      "size": [
+       32,
+       4
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Generique_Roof",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Generique_Grass",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Generique_Chassis",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Glass",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "Generique_Wood",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Decal",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "Grond_Leaves",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "MASK"
+    },
+    {
+     "name": "material",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "MASK"
+    },
+    {
+     "name": "Grass",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "MASK"
+    },
+    {
+     "name": "PaletteMaterial001",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "PaletteMaterial002",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "PaletteMaterial003",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "BLEND"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     16.272,
+     10.393,
+     15.328
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "abandoned Second Empire / Gothic house, mansard roof and dormers (Ashbourne residential streets). Source upload: \"Abandoned Gothic House\"",
+   "bytes": {
+    "hi": 8900132,
+    "mobile": 8344380,
+    "lite": 366620
+   },
+   "optimization": "meshopt simplify null→17199 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4484 tris",
    "status": "validated",
    "quality": 3
   },
