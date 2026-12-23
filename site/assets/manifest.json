@@ -1,12 +1,12 @@
 {
  "version": 2,
- "generated": "2026-12-22T20:58:45.337Z",
+ "generated": "2026-12-23T20:58:53.670Z",
  "counts": {
   "pbr_texture": 28,
   "hdri": 2,
   "model": 103,
   "foliage_atlas": 4,
-  "character": 4
+  "character": 8
  },
  "errors": [],
  "assets": [
@@ -49,7 +49,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"asphalt\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -94,7 +94,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"brick\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -139,7 +139,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"sidewalk\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -179,7 +179,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"concrete\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -219,7 +219,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"plaster\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -259,7 +259,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"paint_peel\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -299,7 +299,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"tile\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -344,7 +344,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"wood_floor\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -394,7 +394,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"siding\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -439,7 +439,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"wood\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -484,7 +484,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"metal\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -529,7 +529,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"metal_plate\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -574,7 +574,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"bark\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -619,7 +619,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"forest\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -664,7 +664,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"grass\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -709,7 +709,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"mud\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -754,7 +754,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"roof\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -799,7 +799,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"fabric\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -844,7 +844,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"denim\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -884,7 +884,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"leather\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -929,7 +929,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"rock\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -974,7 +974,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"stone\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -1019,7 +1019,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"gravel\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -1064,7 +1064,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"tile_hosp\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -1109,7 +1109,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"brick_dark\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -1154,7 +1154,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"creature_skin\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -1199,7 +1199,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"moss\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -1239,7 +1239,7 @@
      512
     ]
    },
-   "physicalSize": "\u22482 m tile (ambientCG default)",
+   "physicalSize": "≈2 m tile (ambientCG default)",
    "usage": "PBR material slot \"terrazzo\"",
    "optimization": "resized 1K/512, JPEG q82/q78, linear maps grey",
    "status": "validated",
@@ -1458,7 +1458,7 @@
     "lite": 141896,
     "lod1": 56564
    },
-   "optimization": "meshopt simplify 13960\u21923718 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 932 tris",
+   "optimization": "meshopt simplify 13960→3718 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 932 tris",
    "status": "validated",
    "quality": 3
   },
@@ -1579,7 +1579,7 @@
     "lite": 100836,
     "lod1": 62228
    },
-   "optimization": "meshopt simplify 40252\u21925539 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1928 tris",
+   "optimization": "meshopt simplify 40252→5539 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1928 tris",
    "status": "validated",
    "quality": 3
   },
@@ -1708,7 +1708,7 @@
     "lite": 56836,
     "lod1": 332232
    },
-   "optimization": "meshopt simplify 20338\u21922998 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 751 tris",
+   "optimization": "meshopt simplify 20338→2998 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 751 tris",
    "status": "validated",
    "quality": 3
   },
@@ -1829,7 +1829,7 @@
     "lite": 67124,
     "lod1": 27440
    },
-   "optimization": "meshopt simplify 4482\u21922426 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 606 tris",
+   "optimization": "meshopt simplify 4482→2426 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 606 tris",
    "status": "validated",
    "quality": 3
   },
@@ -1950,7 +1950,7 @@
     "lite": 53120,
     "lod1": 21272
    },
-   "optimization": "meshopt simplify 2880\u21921200 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 424 tris",
+   "optimization": "meshopt simplify 2880→1200 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 424 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2071,7 +2071,7 @@
     "lite": 55272,
     "lod1": 24144
    },
-   "optimization": "meshopt simplify 4404\u21921200 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 399 tris",
+   "optimization": "meshopt simplify 4404→1200 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 399 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2192,7 +2192,7 @@
     "lite": 77380,
     "lod1": 40904
    },
-   "optimization": "meshopt simplify 6301\u21921419 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 910 tris",
+   "optimization": "meshopt simplify 6301→1419 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 910 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2313,7 +2313,7 @@
     "lite": 48068,
     "lod1": 18760
    },
-   "optimization": "meshopt simplify 16952\u21921080 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 270 tris",
+   "optimization": "meshopt simplify 16952→1080 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 270 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2434,7 +2434,7 @@
     "lite": 58896,
     "lod1": 27780
    },
-   "optimization": "meshopt simplify 6576\u21921394 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 422 tris",
+   "optimization": "meshopt simplify 6576→1394 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 422 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2723,7 +2723,7 @@
     "lite": 210496,
     "lod1": 764476
    },
-   "optimization": "meshopt simplify 18986\u21924640 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1234 tris",
+   "optimization": "meshopt simplify 18986→4640 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1234 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2844,7 +2844,7 @@
     "lite": 82764,
     "lod1": 51260
    },
-   "optimization": "meshopt simplify 12592\u21923324 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1680 tris",
+   "optimization": "meshopt simplify 12592→3324 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1680 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2965,7 +2965,7 @@
     "lite": 40512,
     "lod1": 16276
    },
-   "optimization": "meshopt simplify 60928\u21921500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 370 tris",
+   "optimization": "meshopt simplify 60928→1500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 370 tris",
    "status": "validated",
    "quality": 3
   },
@@ -2976,7 +2976,7 @@
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/fire_hydrant",
    "authors": [
-    "Gon\u00e7alo Fel\u00edcio"
+    "Gonçalo Felício"
    ],
    "path": {
     "hi": "models/fire_hydrant.glb",
@@ -3142,7 +3142,7 @@
     "lite": 112816,
     "lod1": 52140
    },
-   "optimization": "meshopt simplify 86316\u21926080 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1520 tris",
+   "optimization": "meshopt simplify 86316→6080 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1520 tris",
    "status": "validated",
    "quality": 3
   },
@@ -3263,7 +3263,7 @@
     "lite": 69776,
     "lod1": 44712
    },
-   "optimization": "meshopt simplify 49990\u21923498 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 903 tris",
+   "optimization": "meshopt simplify 49990→3498 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 903 tris",
    "status": "validated",
    "quality": 3
   },
@@ -3384,7 +3384,7 @@
     "lite": 58268,
     "lod1": 31416
    },
-   "optimization": "meshopt simplify 6898\u21921499 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 756 tris",
+   "optimization": "meshopt simplify 6898→1499 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 756 tris",
    "status": "validated",
    "quality": 3
   },
@@ -3505,7 +3505,7 @@
     "lite": 76012,
     "lod1": 77320
    },
-   "optimization": "meshopt simplify 26406\u21924673 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2889 tris",
+   "optimization": "meshopt simplify 26406→4673 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2889 tris",
    "status": "validated",
    "quality": 3
   },
@@ -3626,7 +3626,7 @@
     "lite": 62528,
     "lod1": 28784
    },
-   "optimization": "meshopt simplify 3718\u2192759 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 404 tris",
+   "optimization": "meshopt simplify 3718→759 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 404 tris",
    "status": "validated",
    "quality": 3
   },
@@ -3747,7 +3747,7 @@
     "lite": 44420,
     "lod1": 23468
    },
-   "optimization": "meshopt simplify 4348\u21921500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 510 tris",
+   "optimization": "meshopt simplify 4348→1500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 510 tris",
    "status": "validated",
    "quality": 3
   },
@@ -3892,7 +3892,7 @@
     "lite": 70628,
     "lod1": 43944
    },
-   "optimization": "meshopt simplify 17820\u21922148 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1297 tris",
+   "optimization": "meshopt simplify 17820→2148 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1297 tris",
    "status": "validated",
    "quality": 3
   },
@@ -4013,7 +4013,7 @@
     "lite": 55172,
     "lod1": 22920
    },
-   "optimization": "meshopt simplify 10628\u2192999 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 248 tris",
+   "optimization": "meshopt simplify 10628→999 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 248 tris",
    "status": "validated",
    "quality": 3
   },
@@ -4134,7 +4134,7 @@
     "lite": 38428,
     "lod1": 17040
    },
-   "optimization": "meshopt simplify 228\u2192228 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 150 tris",
+   "optimization": "meshopt simplify 228→228 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 150 tris",
    "status": "validated",
    "quality": 3
   },
@@ -4255,7 +4255,7 @@
     "lite": 47868,
     "lod1": 24944
    },
-   "optimization": "meshopt simplify 6176\u2192716 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 544 tris",
+   "optimization": "meshopt simplify 6176→716 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 544 tris",
    "status": "validated",
    "quality": 3
   },
@@ -4266,7 +4266,7 @@
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/Television_01",
    "authors": [
-    "Gabriel Radi\u0107"
+    "Gabriel Radić"
    ],
    "path": {
     "hi": "models/Television_01.glb",
@@ -4376,7 +4376,7 @@
     "lite": 56208,
     "lod1": 26372
    },
-   "optimization": "meshopt simplify 1918\u21921500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 390 tris",
+   "optimization": "meshopt simplify 1918→1500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 390 tris",
    "status": "validated",
    "quality": 3
   },
@@ -4513,7 +4513,7 @@
     "lite": 100528,
     "lod1": 51876
    },
-   "optimization": "meshopt simplify 22893\u21922972 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1619 tris",
+   "optimization": "meshopt simplify 22893→2972 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1619 tris",
    "status": "validated",
    "quality": 3
   },
@@ -4706,7 +4706,7 @@
     "lite": 102268,
     "lod1": 359520
    },
-   "optimization": "meshopt simplify 4446\u21922046 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 578 tris",
+   "optimization": "meshopt simplify 4446→2046 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 578 tris",
    "status": "validated",
    "quality": 3
   },
@@ -4828,7 +4828,7 @@
     "lite": 131172,
     "lod1": 100144
    },
-   "optimization": "meshopt simplify 21272\u21924636 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3963 tris",
+   "optimization": "meshopt simplify 21272→4636 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3963 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5005,7 +5005,7 @@
     "lite": 188920,
     "lod1": 120364
    },
-   "optimization": "meshopt simplify 12340\u21927000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4658 tris",
+   "optimization": "meshopt simplify 12340→7000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4658 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5126,7 +5126,7 @@
     "lite": 62328,
     "lod1": 25360
    },
-   "optimization": "meshopt simplify 20022\u21921500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 374 tris",
+   "optimization": "meshopt simplify 20022→1500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 374 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5247,7 +5247,7 @@
     "lite": 62700,
     "lod1": 32296
    },
-   "optimization": "meshopt simplify 5238\u21922325 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 936 tris",
+   "optimization": "meshopt simplify 5238→2325 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 936 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5368,7 +5368,7 @@
     "lite": 91564,
     "lod1": 64312
    },
-   "optimization": "meshopt simplify 6372\u21923048 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3034 tris",
+   "optimization": "meshopt simplify 6372→3048 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3034 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5489,7 +5489,7 @@
     "lite": 80184,
     "lod1": 53684
    },
-   "optimization": "meshopt simplify 10476\u21922994 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1827 tris",
+   "optimization": "meshopt simplify 10476→2994 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1827 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5610,7 +5610,7 @@
     "lite": 54856,
     "lod1": 23088
    },
-   "optimization": "meshopt simplify 1473\u21921473 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 368 tris",
+   "optimization": "meshopt simplify 1473→1473 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 368 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5731,7 +5731,7 @@
     "lite": 93780,
     "lod1": 31948
    },
-   "optimization": "meshopt simplify 41046\u21924765 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1191 tris",
+   "optimization": "meshopt simplify 41046→4765 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1191 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5853,7 +5853,7 @@
     "lite": 109052,
     "lod1": 32412
    },
-   "optimization": "meshopt simplify 6232\u21923000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 750 tris",
+   "optimization": "meshopt simplify 6232→3000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 750 tris",
    "status": "validated",
    "quality": 3
   },
@@ -5974,7 +5974,7 @@
     "lite": 171632,
     "lod1": 55888
    },
-   "optimization": "meshopt simplify 27327\u21922889 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 719 tris",
+   "optimization": "meshopt simplify 27327→2889 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 719 tris",
    "status": "validated",
    "quality": 3
   },
@@ -6095,7 +6095,7 @@
     "lite": 65672,
     "lod1": 28368
    },
-   "optimization": "meshopt simplify 101802\u21924000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1000 tris",
+   "optimization": "meshopt simplify 101802→4000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1000 tris",
    "status": "validated",
    "quality": 3
   },
@@ -6216,7 +6216,7 @@
     "lite": 73092,
     "lod1": 95596
    },
-   "optimization": "meshopt simplify 16803\u21923535 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 882 tris",
+   "optimization": "meshopt simplify 16803→3535 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 882 tris",
    "status": "validated",
    "quality": 3
   },
@@ -6337,7 +6337,7 @@
     "lite": 50188,
     "lod1": 28832
    },
-   "optimization": "meshopt simplify 63127\u21924000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1000 tris",
+   "optimization": "meshopt simplify 63127→4000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1000 tris",
    "status": "validated",
    "quality": 3
   },
@@ -6458,7 +6458,7 @@
     "lite": 133752,
     "lod1": 144028
    },
-   "optimization": "meshopt simplify 27548\u21928774 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3819 tris",
+   "optimization": "meshopt simplify 27548→8774 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3819 tris",
    "status": "validated",
    "quality": 3
   },
@@ -6587,7 +6587,7 @@
     "lite": 67080,
     "lod1": 582196
    },
-   "optimization": "meshopt simplify 10562\u21923040 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 761 tris",
+   "optimization": "meshopt simplify 10562→3040 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 761 tris",
    "status": "validated",
    "quality": 3
   },
@@ -6764,7 +6764,7 @@
     "lite": 237980,
     "lod1": 197992
    },
-   "optimization": "meshopt simplify 42350\u219212076 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 6061 tris",
+   "optimization": "meshopt simplify 42350→12076 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 6061 tris",
    "status": "validated",
    "quality": 3
   },
@@ -6775,7 +6775,7 @@
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/old_gas_mask",
    "authors": [
-    "Micha\u0142 Wi\u015bniewski"
+    "Michał Wiśniewski"
    ],
    "path": {
     "hi": "models/old_gas_mask.glb",
@@ -6885,7 +6885,7 @@
     "lite": 70356,
     "lod1": 43864
    },
-   "optimization": "meshopt simplify 18900\u21922656 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1163 tris",
+   "optimization": "meshopt simplify 18900→2656 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1163 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7006,7 +7006,7 @@
     "lite": 49448,
     "lod1": 33192
    },
-   "optimization": "meshopt simplify 212992\u21922238 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 559 tris",
+   "optimization": "meshopt simplify 212992→2238 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 559 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7135,7 +7135,7 @@
     "lite": 77600,
     "lod1": 175632
    },
-   "optimization": "meshopt simplify 33902\u21924853 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1432 tris",
+   "optimization": "meshopt simplify 33902→4853 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1432 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7256,7 +7256,7 @@
     "lite": 67436,
     "lod1": 42780
    },
-   "optimization": "meshopt simplify 11866\u21922498 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1020 tris",
+   "optimization": "meshopt simplify 11866→2498 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1020 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7377,7 +7377,7 @@
     "lite": 59700,
     "lod1": 27828
    },
-   "optimization": "meshopt simplify 724\u2192724 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 360 tris",
+   "optimization": "meshopt simplify 724→724 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 360 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7506,7 +7506,7 @@
     "lite": 80900,
     "lod1": 623612
    },
-   "optimization": "meshopt simplify 4668\u21922746 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 761 tris",
+   "optimization": "meshopt simplify 4668→2746 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 761 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7627,7 +7627,7 @@
     "lite": 65544,
     "lod1": 28448
    },
-   "optimization": "meshopt simplify 10106\u21922500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 625 tris",
+   "optimization": "meshopt simplify 10106→2500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 625 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7772,7 +7772,7 @@
     "lite": 168392,
     "lod1": 888132
    },
-   "optimization": "meshopt simplify 26419\u21929213 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4607 tris",
+   "optimization": "meshopt simplify 26419→9213 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4607 tris",
    "status": "validated",
    "quality": 3
   },
@@ -7894,7 +7894,7 @@
     "lite": 91176,
     "lod1": 57992
    },
-   "optimization": "meshopt simplify 13360\u21922817 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2309 tris",
+   "optimization": "meshopt simplify 13360→2817 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2309 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8015,7 +8015,7 @@
     "lite": 125628,
     "lod1": 103596
    },
-   "optimization": "meshopt simplify 18902\u21926726 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 6139 tris",
+   "optimization": "meshopt simplify 18902→6726 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 6139 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8136,7 +8136,7 @@
     "lite": 45220,
     "lod1": 22076
    },
-   "optimization": "meshopt simplify 630\u2192630 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 178 tris",
+   "optimization": "meshopt simplify 630→630 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 178 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8297,7 +8297,7 @@
     "lite": 124704,
     "lod1": 176112
    },
-   "optimization": "meshopt simplify 9927\u21923151 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1788 tris",
+   "optimization": "meshopt simplify 9927→3151 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1788 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8482,7 +8482,7 @@
     "lite": 156932,
     "lod1": 90668
    },
-   "optimization": "meshopt simplify 27659\u21926130 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2242 tris",
+   "optimization": "meshopt simplify 27659→6130 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2242 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8611,7 +8611,7 @@
     "lite": 50812,
     "lod1": 510772
    },
-   "optimization": "meshopt simplify 8120\u21921199 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 302 tris",
+   "optimization": "meshopt simplify 8120→1199 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 302 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8732,7 +8732,7 @@
     "lite": 53356,
     "lod1": 28004
    },
-   "optimization": "meshopt simplify 4101\u21922500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 625 tris",
+   "optimization": "meshopt simplify 4101→2500 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 625 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8853,7 +8853,7 @@
     "lite": 61356,
     "lod1": 28376
    },
-   "optimization": "meshopt simplify 5626\u21922006 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 500 tris",
+   "optimization": "meshopt simplify 5626→2006 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 500 tris",
    "status": "validated",
    "quality": 3
   },
@@ -8974,7 +8974,7 @@
     "lite": 43548,
     "lod1": 20460
    },
-   "optimization": "meshopt simplify 600\u2192600 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 150 tris",
+   "optimization": "meshopt simplify 600→600 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 150 tris",
    "status": "validated",
    "quality": 3
   },
@@ -9175,7 +9175,7 @@
     "lite": 114164,
     "lod1": 68808
    },
-   "optimization": "meshopt simplify 61096\u21922414 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1335 tris",
+   "optimization": "meshopt simplify 61096→2414 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1335 tris",
    "status": "validated",
    "quality": 3
   },
@@ -9296,7 +9296,7 @@
     "lite": 43620,
     "lod1": 20632
    },
-   "optimization": "meshopt simplify 2002\u21921200 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 341 tris",
+   "optimization": "meshopt simplify 2002→1200 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 341 tris",
    "status": "validated",
    "quality": 3
   },
@@ -9417,7 +9417,7 @@
     "lite": 56956,
     "lod1": 23476
    },
-   "optimization": "meshopt simplify 8334\u21921279 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 316 tris",
+   "optimization": "meshopt simplify 8334→1279 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 316 tris",
    "status": "validated",
    "quality": 3
   },
@@ -9547,7 +9547,7 @@
     "lite": 58020,
     "lod1": 550164
    },
-   "optimization": "meshopt simplify 13571\u21921454 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 776 tris",
+   "optimization": "meshopt simplify 13571→1454 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 776 tris",
    "status": "validated",
    "quality": 3
   },
@@ -9692,7 +9692,7 @@
     "lite": 60868,
     "lod1": 31796
    },
-   "optimization": "meshopt simplify 3658\u21921120 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 570 tris",
+   "optimization": "meshopt simplify 3658→1120 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 570 tris",
    "status": "validated",
    "quality": 3
   },
@@ -9813,7 +9813,7 @@
     "lite": 126464,
     "lod1": 82980
    },
-   "optimization": "meshopt simplify 16598\u21926257 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3205 tris",
+   "optimization": "meshopt simplify 16598→6257 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3205 tris",
    "status": "validated",
    "quality": 3
   },
@@ -9824,7 +9824,7 @@
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/chemistry_set",
    "authors": [
-    "Ji\u0159\u00ed Pt\u00e1\u010dek"
+    "Jiří Ptáček"
    ],
    "path": {
     "hi": "models/chemistry_set.glb",
@@ -9942,7 +9942,7 @@
     "lite": 93824,
     "lod1": 609528
    },
-   "optimization": "meshopt simplify 41958\u21923510 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1492 tris",
+   "optimization": "meshopt simplify 41958→3510 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1492 tris",
    "status": "validated",
    "quality": 3
   },
@@ -10063,7 +10063,7 @@
     "lite": 66800,
     "lod1": 35012
    },
-   "optimization": "meshopt simplify 8434\u21922028 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 872 tris",
+   "optimization": "meshopt simplify 8434→2028 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 872 tris",
    "status": "validated",
    "quality": 3
   },
@@ -10184,7 +10184,7 @@
     "lite": 68200,
     "lod1": 43852
    },
-   "optimization": "meshopt simplify 9216\u21923039 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1937 tris",
+   "optimization": "meshopt simplify 9216→3039 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1937 tris",
    "status": "validated",
    "quality": 3
   },
@@ -10385,7 +10385,7 @@
     "lite": 80180,
     "lod1": 166544
    },
-   "optimization": "meshopt simplify 7208\u21921826 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 461 tris",
+   "optimization": "meshopt simplify 7208→1826 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 461 tris",
    "status": "validated",
    "quality": 3
   },
@@ -10562,7 +10562,7 @@
     "lite": 98772,
     "lod1": 457452
    },
-   "optimization": "meshopt simplify 8321\u21921579 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 858 tris",
+   "optimization": "meshopt simplify 8321→1579 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 858 tris",
    "status": "validated",
    "quality": 3
   },
@@ -10707,7 +10707,7 @@
     "lite": 52436,
     "lod1": 19780
    },
-   "optimization": "meshopt simplify 1104\u2192798 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 304 tris",
+   "optimization": "meshopt simplify 1104→798 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 304 tris",
    "status": "validated",
    "quality": 3
   },
@@ -10828,7 +10828,7 @@
     "lite": 60280,
     "lod1": 26284
    },
-   "optimization": "meshopt simplify 57216\u21921199 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 313 tris",
+   "optimization": "meshopt simplify 57216→1199 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 313 tris",
    "status": "validated",
    "quality": 3
   },
@@ -10949,7 +10949,7 @@
     "lite": 54488,
     "lod1": 19684
    },
-   "optimization": "meshopt simplify 3520\u21921560 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 390 tris",
+   "optimization": "meshopt simplify 3520→1560 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 390 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11070,7 +11070,7 @@
     "lite": 72868,
     "lod1": 37404
    },
-   "optimization": "meshopt simplify 38140\u21924000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 923 tris",
+   "optimization": "meshopt simplify 38140→4000 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 923 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11231,7 +11231,7 @@
     "lite": 98748,
     "lod1": 54360
    },
-   "optimization": "meshopt simplify 9530\u21922678 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1360 tris",
+   "optimization": "meshopt simplify 9530→2678 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1360 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11352,7 +11352,7 @@
     "lite": 188232,
     "lod1": 122780
    },
-   "optimization": "meshopt simplify 27739\u21925120 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4055 tris",
+   "optimization": "meshopt simplify 27739→5120 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4055 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11665,7 +11665,7 @@
     "lite": 259184,
     "lod1": 123228
    },
-   "optimization": "meshopt simplify 41936\u21923225 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1578 tris",
+   "optimization": "meshopt simplify 41936→3225 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1578 tris",
    "status": "validated",
    "quality": 3
   },
@@ -11855,7 +11855,7 @@
     "mobile": 2325580,
     "lite": 188340
    },
-   "optimization": "meshopt simplify null\u219264219 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 18205 tris",
+   "optimization": "meshopt simplify null→64219 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 18205 tris",
    "status": "validated",
    "quality": 3
   },
@@ -12045,7 +12045,7 @@
     "mobile": 1924816,
     "lite": 197408
    },
-   "optimization": "meshopt simplify null\u219268682 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19550 tris",
+   "optimization": "meshopt simplify null→68682 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19550 tris",
    "status": "validated",
    "quality": 3
   },
@@ -12235,7 +12235,7 @@
     "mobile": 2115200,
     "lite": 226200
    },
-   "optimization": "meshopt simplify null\u219263345 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 17877 tris",
+   "optimization": "meshopt simplify null→63345 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 17877 tris",
    "status": "validated",
    "quality": 3
   },
@@ -12425,7 +12425,7 @@
     "mobile": 2408296,
     "lite": 225820
    },
-   "optimization": "meshopt simplify null\u219269226 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 18139 tris",
+   "optimization": "meshopt simplify null→69226 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 18139 tris",
    "status": "validated",
    "quality": 3
   },
@@ -12665,13 +12665,13 @@
    "lod": [
     "lod0"
    ],
-   "usage": "Kessler Sentinel PI \u2014 Ashbourne Police (interceptor utility): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Police car SUV (Ford Police Interceptor Utility)",
+   "usage": "Kessler Sentinel PI — Ashbourne Police (interceptor utility): parked/abandoned vehicle (fictional brand; real badges removed). Source upload: Police car SUV (Ford Police Interceptor Utility)",
    "bytes": {
     "hi": 3344568,
     "mobile": 3314064,
     "lite": 520208
    },
-   "optimization": "meshopt simplify null\u219269541 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19564 tris",
+   "optimization": "meshopt simplify null→69541 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 19564 tris",
    "status": "validated",
    "quality": 3
   },
@@ -12869,7 +12869,7 @@
     "mobile": 678880,
     "lite": 322000
    },
-   "optimization": "meshopt simplify 11472\u219211476 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 11476 tris",
+   "optimization": "meshopt simplify 11472→11476 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 11476 tris",
    "status": "validated",
    "quality": 3
   },
@@ -13044,7 +13044,7 @@
     "mobile": 877480,
     "lite": 757592
    },
-   "optimization": "meshopt simplify 4188\u21924188 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4188 tris",
+   "optimization": "meshopt simplify 4188→4188 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4188 tris",
    "status": "validated",
    "quality": 3
   },
@@ -13162,7 +13162,7 @@
     "mobile": 892696,
     "lite": 246308
    },
-   "optimization": "meshopt simplify null\u21928955 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 8858 tris",
+   "optimization": "meshopt simplify null→8955 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 8858 tris",
    "status": "validated",
    "quality": 3
   },
@@ -13664,7 +13664,7 @@
     "mobile": 426988,
     "lite": 254156
    },
-   "optimization": "meshopt simplify null\u21923002 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2810 tris",
+   "optimization": "meshopt simplify null→3002 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2810 tris",
    "status": "validated",
    "quality": 3
   },
@@ -13782,7 +13782,7 @@
     "mobile": 58060,
     "lite": 23216
    },
-   "optimization": "meshopt simplify null\u2192716 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 288 tris",
+   "optimization": "meshopt simplify null→716 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 288 tris",
    "status": "validated",
    "quality": 3
   },
@@ -13894,13 +13894,13 @@
    "lod": [
     "lod0"
    ],
-   "usage": "curbside mailbox on a post. Source upload: \"Home US Mailbox \ud83d\udceb\"",
+   "usage": "curbside mailbox on a post. Source upload: \"Home US Mailbox 📫\"",
    "bytes": {
     "hi": 73328,
     "mobile": 54540,
     "lite": 30144
    },
-   "optimization": "meshopt simplify null\u2192518 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 224 tris",
+   "optimization": "meshopt simplify null→518 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 224 tris",
    "status": "validated",
    "quality": 3
   },
@@ -14074,7 +14074,7 @@
     "mobile": 464608,
     "lite": 154508
    },
-   "optimization": "meshopt simplify null\u21924325 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3579 tris",
+   "optimization": "meshopt simplify null→4325 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3579 tris",
    "status": "validated",
    "quality": 3
   },
@@ -14240,7 +14240,7 @@
     "mobile": 167240,
     "lite": 93972
    },
-   "optimization": "meshopt simplify null\u21921872 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1241 tris",
+   "optimization": "meshopt simplify null→1872 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1241 tris",
    "status": "validated",
    "quality": 3
   },
@@ -14251,7 +14251,7 @@
    "license": "CC BY 4.0",
    "source": "https://sketchfab.com/3d-models/c581e147fad94beb8f333b57c24024e8",
    "authors": [
-    "c.m.a (C\u00e9cile Amstad)"
+    "c.m.a (Cécile Amstad)"
    ],
    "path": {
     "hi": "models/iv_pole.glb",
@@ -14478,7 +14478,7 @@
     "mobile": 350728,
     "lite": 127896
    },
-   "optimization": "meshopt simplify null\u21926225 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2782 tris",
+   "optimization": "meshopt simplify null→6225 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2782 tris",
    "status": "validated",
    "quality": 3
   },
@@ -14596,7 +14596,7 @@
     "mobile": 389472,
     "lite": 170356
    },
-   "optimization": "meshopt simplify null\u21923898 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3783 tris",
+   "optimization": "meshopt simplify null→3898 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3783 tris",
    "status": "validated",
    "quality": 3
   },
@@ -14714,7 +14714,7 @@
     "mobile": 421048,
     "lite": 87456
    },
-   "optimization": "meshopt simplify null\u21926743 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2451 tris",
+   "optimization": "meshopt simplify null→6743 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2451 tris",
    "status": "validated",
    "quality": 3
   },
@@ -14848,7 +14848,7 @@
     "mobile": 221244,
     "lite": 55780
    },
-   "optimization": "meshopt simplify null\u21923529 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 882 tris",
+   "optimization": "meshopt simplify null→3529 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 882 tris",
    "status": "validated",
    "quality": 3
   },
@@ -14966,7 +14966,7 @@
     "mobile": 283948,
     "lite": 101760
    },
-   "optimization": "meshopt simplify null\u21924058 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2030 tris",
+   "optimization": "meshopt simplify null→4058 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 2030 tris",
    "status": "validated",
    "quality": 3
   },
@@ -15140,7 +15140,7 @@
     "mobile": 407784,
     "lite": 160304
    },
-   "optimization": "meshopt simplify null\u21923773 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3572 tris",
+   "optimization": "meshopt simplify null→3773 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3572 tris",
    "status": "validated",
    "quality": 3
   },
@@ -16250,7 +16250,7 @@
     "mobile": 2419268,
     "lite": 614140
    },
-   "optimization": "meshopt simplify null\u219215499 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4160 tris",
+   "optimization": "meshopt simplify null→15499 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4160 tris",
    "status": "validated",
    "quality": 3
   },
@@ -16840,7 +16840,7 @@
     "mobile": 8344380,
     "lite": 366620
    },
-   "optimization": "meshopt simplify null\u219217199 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4484 tris",
+   "optimization": "meshopt simplify null→17199 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4484 tris",
    "status": "validated",
    "quality": 3
   },
@@ -16848,6 +16848,7 @@
    "name": "fp_pistol",
    "kind": "model",
    "category": "character",
+   "hero": true,
    "license": "CC BY 4.0",
    "source": "https://sketchfab.com/3d-models/0d7a343dcb6f401197a73c91aee93f6d",
    "authors": [
@@ -17085,10 +17086,9 @@
     "mobile": 4935372,
     "lite": 3450076
    },
-   "optimization": "meshopt simplify 32670\u219232670 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 32670 tris",
+   "optimization": "meshopt simplify 32670→32670 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 32670 tris",
    "status": "validated",
-   "quality": 3,
-   "hero": true
+   "quality": 3
   },
   {
    "name": "flashlight_mag",
@@ -17220,7 +17220,7 @@
     "mobile": 167904,
     "lite": 108080
    },
-   "optimization": "meshopt simplify 1248\u21921248 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1248 tris",
+   "optimization": "meshopt simplify 1248→1248 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1248 tris",
    "status": "validated",
    "quality": 3
   },
@@ -17228,6 +17228,7 @@
    "name": "watcher",
    "kind": "model",
    "category": "character",
+   "hero": true,
    "license": "CC BY 4.0",
    "source": "https://sketchfab.com/3d-models/22a418d047764a23b73b539686b988c6",
    "authors": [
@@ -17332,16 +17333,15 @@
    "lod": [
     "lod0"
    ],
-   "usage": "The Watcher (2.22 m, grey, emaciated): every Watcher in the campaign. Albedo desaturated to grey skin; eye-shine and runtime rig added by the game. Source upload: \"Gaunt Horror Creature \u2013 Free Creepy 3D Model\"",
+   "usage": "The Watcher (2.22 m, grey, emaciated): every Watcher in the campaign. Albedo desaturated to grey skin; eye-shine and runtime rig added by the game. Source upload: \"Gaunt Horror Creature – Free Creepy 3D Model\"",
    "bytes": {
     "hi": 3367732,
     "mobile": 2895432,
     "lite": 620860
    },
-   "optimization": "meshopt simplify 76331\u219276331 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 30531 tris",
+   "optimization": "meshopt simplify 76331→76331 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 30531 tris",
    "status": "validated",
-   "quality": 3,
-   "hero": true
+   "quality": 3
   },
   {
    "name": "tree_conifer",
@@ -17795,7 +17795,7 @@
     "mobile": 405620,
     "lod1": 405620
    },
-   "optimization": "real trunk + branches meshopt-simplified (\u2248123 k \u2192 3.2 k / 520 tris); 1.9 M modelled leaves replaced by sparse leaf-cluster cards at the scan\u2019s leaf positions; meshopt compression",
+   "optimization": "real trunk + branches meshopt-simplified (≈123 k → 3.2 k / 520 tris); 1.9 M modelled leaves replaced by sparse leaf-cluster cards at the scan’s leaf positions; meshopt compression",
    "status": "validated",
    "quality": 4
   },
@@ -17995,107 +17995,93 @@
    "kind": "character",
    "category": "crew",
    "license": "CC0 1.0",
-   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "source": "https://grab3d.com/models/characters/female-pilot/",
    "authors": [
-    "Quaternius"
+    "Grab3D"
    ],
    "path": {
     "hi": "models/crew_mara.glb",
-    "mobile": "models/crew_mara.glb"
+    "mobile": "models/mobile/crew_mara.glb"
    },
+   "credit": true,
    "dims": [
-    2,
-    1.978,
-    0.879
+    1.04,
+    1.72,
+    0.32
    ],
    "tris": {
-    "hi": 6752
+    "hi": 22500
    },
    "textures": {
-    "hi": []
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ]
    },
    "materials": [
     {
-     "name": "Skin",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Shirt",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Pants",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Belt",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Face",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Hair",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
      "ao": false,
      "alpha": "OPAQUE"
     }
    ],
    "anims": [
     {
-     "name": "Death",
-     "duration": 2.29
-    },
-    {
-     "name": "Idle",
-     "duration": 4.17
-    },
-    {
      "name": "Run",
-     "duration": 0.88
+     "duration": 0.63
     },
     {
      "name": "Walk",
-     "duration": 1.25
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
     }
    ],
    "skins": 1,
    "collision": {
     "type": "capsule",
-    "height": 1.978,
-    "radius": 0.6666666666666666
+    "height": 0.02,
+    "radius": 0.004
    },
    "lod": [
     "lod0"
    ],
-   "usage": "Mara (crew): Quaternius Ultimate Animated Character Pack \"Casual2_Female\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "usage": "Mara (crew): Grab3D \"Female Pilot\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D, per its LICENSE.txt), navy bomber recoloured to worn dark-brown leather, dark-brown hair, khaki cargo recoloured to dark denim; grime, wear and mud worked into the albedo and roughness (tools/assets/make_crew_real.mjs)",
    "bytes": {
-    "hi": 456228
+    "hi": 901412
    },
-   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "optimization": "300k-tri source simplified to 22.5k (hi) / 9k (mobile) with meshoptimizer; maps 2K -> 1K (hi) / 512 (mobile) JPEG; walk/run kept in place as Walk/Run; Idle and Death built from the rig; meshopt compression",
    "status": "validated",
    "quality": 3
   },
@@ -18104,107 +18090,93 @@
    "kind": "character",
    "category": "crew",
    "license": "CC0 1.0",
-   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "source": "https://grab3d.com/models/characters/hiker/",
    "authors": [
-    "Quaternius"
+    "Grab3D"
    ],
    "path": {
     "hi": "models/crew_elias.glb",
-    "mobile": "models/crew_elias.glb"
+    "mobile": "models/mobile/crew_elias.glb"
    },
+   "credit": true,
    "dims": [
-    2,
-    1.978,
-    0.669
+    1.14,
+    1.8,
+    0.58
    ],
    "tris": {
-    "hi": 4920
+    "hi": 22500
    },
    "textures": {
-    "hi": []
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ]
    },
    "materials": [
     {
-     "name": "Skin",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Shirt",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Pants",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Belt",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Face",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Hair",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
      "ao": false,
      "alpha": "OPAQUE"
     }
    ],
    "anims": [
     {
-     "name": "Death",
-     "duration": 2.29
-    },
-    {
-     "name": "Idle",
-     "duration": 4.17
-    },
-    {
      "name": "Run",
-     "duration": 0.88
+     "duration": 0.63
     },
     {
      "name": "Walk",
-     "duration": 1.25
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
     }
    ],
    "skins": 1,
    "collision": {
     "type": "capsule",
-    "height": 1.978,
-    "radius": 0.6666666666666666
+    "height": 0.02,
+    "radius": 0.004333333333333333
    },
    "lod": [
     "lod0"
    ],
-   "usage": "Elias (crew): Quaternius Ultimate Animated Character Pack \"Casual3_Male\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "usage": "Elias (crew): Grab3D \"Hiker\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D, per its LICENSE.txt), red fleece recoloured to a waxed olive-brown canvas work coat, ginger hair and beard to dark brown, dark work trousers; grime, wear and mud worked into the albedo and roughness (tools/assets/make_crew_real.mjs)",
    "bytes": {
-    "hi": 432420
+    "hi": 880636
    },
-   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "optimization": "300k-tri source simplified to 22.5k (hi) / 9k (mobile) with meshoptimizer; maps 2K -> 1K (hi) / 512 (mobile) JPEG; walk/run kept in place as Walk/Run; Idle and Death built from the rig; meshopt compression",
    "status": "validated",
    "quality": 3
   },
@@ -18213,107 +18185,93 @@
    "kind": "character",
    "category": "crew",
    "license": "CC0 1.0",
-   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "source": "https://grab3d.com/models/characters/teen-girl/",
    "authors": [
-    "Quaternius"
+    "Grab3D"
    ],
    "path": {
     "hi": "models/crew_june.glb",
-    "mobile": "models/crew_june.glb"
+    "mobile": "models/mobile/crew_june.glb"
    },
+   "credit": true,
    "dims": [
-    2,
-    1.978,
-    0.944
+    0.92,
+    1.6,
+    0.41
    ],
    "tris": {
-    "hi": 6624
+    "hi": 22500
    },
    "textures": {
-    "hi": []
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ]
    },
    "materials": [
     {
-     "name": "Skin",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Shirt",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Pants",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Belt",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Face",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Hair",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
      "ao": false,
      "alpha": "OPAQUE"
     }
    ],
    "anims": [
     {
-     "name": "Death",
-     "duration": 2.29
-    },
-    {
-     "name": "Idle",
-     "duration": 4.17
-    },
-    {
      "name": "Run",
-     "duration": 0.88
+     "duration": 0.63
     },
     {
      "name": "Walk",
-     "duration": 1.25
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
     }
    ],
    "skins": 1,
    "collision": {
     "type": "capsule",
-    "height": 1.978,
-    "radius": 0.6666666666666666
+    "height": 0.02,
+    "radius": 0.004
    },
    "lod": [
     "lod0"
    ],
-   "usage": "June (crew): Quaternius Ultimate Animated Character Pack \"Casual_Female\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "usage": "June (crew): Grab3D \"Teen Girl\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D, per its LICENSE.txt), sage hoodie recoloured to a dark olive field jacket, black hair, charcoal cargo trousers; grime, wear and mud worked into the albedo and roughness (tools/assets/make_crew_real.mjs)",
    "bytes": {
-    "hi": 455612
+    "hi": 808848
    },
-   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "optimization": "300k-tri source simplified to 22.5k (hi) / 9k (mobile) with meshoptimizer; maps 2K -> 1K (hi) / 512 (mobile) JPEG; walk/run kept in place as Walk/Run; Idle and Death built from the rig; meshopt compression",
    "status": "validated",
    "quality": 3
   },
@@ -18322,107 +18280,473 @@
    "kind": "character",
    "category": "crew",
    "license": "CC0 1.0",
-   "source": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+   "source": "https://grab3d.com/models/characters/hoodie-teen/",
    "authors": [
-    "Quaternius"
+    "Grab3D"
    ],
    "path": {
     "hi": "models/crew_tomas.glb",
-    "mobile": "models/crew_tomas.glb"
+    "mobile": "models/mobile/crew_tomas.glb"
    },
+   "credit": true,
    "dims": [
-    1.943,
-    2,
-    0.768
+    0.99,
+    1.7,
+    0.56
    ],
    "tris": {
-    "hi": 2524
+    "hi": 22500
    },
    "textures": {
-    "hi": []
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ]
    },
    "materials": [
     {
-     "name": "Skin",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Shirt",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Vest",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Pants",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Hat",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
-     "ao": false,
-     "alpha": "OPAQUE"
-    },
-    {
-     "name": "Face",
-     "baseColor": false,
-     "normal": false,
-     "roughMetal": false,
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
      "ao": false,
      "alpha": "OPAQUE"
     }
    ],
    "anims": [
     {
-     "name": "Death",
-     "duration": 2.29
-    },
-    {
-     "name": "Idle",
-     "duration": 4.17
-    },
-    {
      "name": "Run",
-     "duration": 0.88
+     "duration": 0.63
     },
     {
      "name": "Walk",
-     "duration": 1.25
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
     }
    ],
    "skins": 1,
    "collision": {
     "type": "capsule",
-    "height": 2,
-    "radius": 0.6476666666666667
+    "height": 0.02,
+    "radius": 0.004
    },
    "lod": [
     "lod0"
    ],
-   "usage": "Tomas (crew): Quaternius Ultimate Animated Character Pack \"Worker_Male\", recoloured to the character card (tools/assets/make_crew.mjs)",
+   "usage": "Tomas (crew): Grab3D \"Hoodie Teen\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D, per its LICENSE.txt), sage hoodie recoloured to a worn brown leather jacket, light jeans to dark denim; grime, wear and mud worked into the albedo and roughness (tools/assets/make_crew_real.mjs)",
    "bytes": {
-    "hi": 409292
+    "hi": 840044
    },
-   "optimization": "Idle/Walk/Run/Death kept, resampled, meshopt compression",
+   "optimization": "300k-tri source simplified to 22.5k (hi) / 9k (mobile) with meshoptimizer; maps 2K -> 1K (hi) / 512 (mobile) JPEG; walk/run kept in place as Walk/Run; Idle and Death built from the rig; meshopt compression",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "town_teacher",
+   "kind": "character",
+   "category": "townsperson",
+   "license": "CC0 1.0",
+   "source": "https://grab3d.com/models/characters/teacher/",
+   "authors": [
+    "Grab3D"
+   ],
+   "path": {
+    "hi": "models/town_teacher.glb",
+    "mobile": "models/mobile/town_teacher.glb"
+   },
+   "credit": true,
+   "dims": [
+    0.013,
+    0.02,
+    0.005
+   ],
+   "tris": {
+    "hi": 9000
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Run",
+     "duration": 0.63
+    },
+    {
+     "name": "Walk",
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 0.02,
+    "radius": 0.004333333333333333
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Ashbourne townsperson (finale congregation, the figure on the tracks): Grab3D \"Teacher\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D), clothes darkened to Sunday black with grime (tools/assets/make_crew_real.mjs)",
+   "bytes": {
+    "hi": 376980
+   },
+   "optimization": "300k-tri source simplified to ~9k (hi) / ~4k (mobile); maps 512 / 256 JPEG; Idle built from the rig; meshopt",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "town_elderly",
+   "kind": "character",
+   "category": "townsperson",
+   "license": "CC0 1.0",
+   "source": "https://grab3d.com/models/characters/elderly-woman/",
+   "authors": [
+    "Grab3D"
+   ],
+   "path": {
+    "hi": "models/town_elderly.glb",
+    "mobile": "models/mobile/town_elderly.glb"
+   },
+   "credit": true,
+   "dims": [
+    0.012,
+    0.02,
+    0.004
+   ],
+   "tris": {
+    "hi": 11962
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Run",
+     "duration": 0.63
+    },
+    {
+     "name": "Walk",
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 0.02,
+    "radius": 0.004
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Ashbourne townsperson (finale congregation, the figure on the tracks): Grab3D \"Elderly Woman\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D), clothes darkened to Sunday black with grime (tools/assets/make_crew_real.mjs)",
+   "bytes": {
+    "hi": 471344
+   },
+   "optimization": "300k-tri source simplified to ~9k (hi) / ~4k (mobile); maps 512 / 256 JPEG; Idle built from the rig; meshopt",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "town_business",
+   "kind": "character",
+   "category": "townsperson",
+   "license": "CC0 1.0",
+   "source": "https://grab3d.com/models/characters/business-woman/",
+   "authors": [
+    "Grab3D"
+   ],
+   "path": {
+    "hi": "models/town_business.glb",
+    "mobile": "models/mobile/town_business.glb"
+   },
+   "credit": true,
+   "dims": [
+    0.011,
+    0.02,
+    0.003
+   ],
+   "tris": {
+    "hi": 9000
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Run",
+     "duration": 0.63
+    },
+    {
+     "name": "Walk",
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 0.02,
+    "radius": 0.0036666666666666666
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Ashbourne townsperson (finale congregation, the figure on the tracks): Grab3D \"Business Woman\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D), clothes darkened to Sunday black with grime (tools/assets/make_crew_real.mjs)",
+   "bytes": {
+    "hi": 328188
+   },
+   "optimization": "300k-tri source simplified to ~9k (hi) / ~4k (mobile); maps 512 / 256 JPEG; Idle built from the rig; meshopt",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "town_tshirt",
+   "kind": "character",
+   "category": "townsperson",
+   "license": "CC0 1.0",
+   "source": "https://grab3d.com/models/characters/man-in-t-shirt/",
+   "authors": [
+    "Grab3D"
+   ],
+   "path": {
+    "hi": "models/town_tshirt.glb",
+    "mobile": "models/mobile/town_tshirt.glb"
+   },
+   "credit": true,
+   "dims": [
+    0.012,
+    0.02,
+    0.004
+   ],
+   "tris": {
+    "hi": 9000
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "rig_normal",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_basecolor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "rig_metallic-rig_roughness",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Material_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Run",
+     "duration": 0.63
+    },
+    {
+     "name": "Walk",
+     "duration": 1
+    },
+    {
+     "name": "Idle",
+     "duration": 4
+    },
+    {
+     "name": "Death",
+     "duration": 1.1
+    }
+   ],
+   "skins": 1,
+   "collision": {
+    "type": "capsule",
+    "height": 0.02,
+    "radius": 0.004
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Ashbourne townsperson (finale congregation, the figure on the tracks): Grab3D \"Man In T Shirt\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D), clothes darkened to Sunday black with grime (tools/assets/make_crew_real.mjs)",
+   "bytes": {
+    "hi": 312580
+   },
+   "optimization": "300k-tri source simplified to ~9k (hi) / ~4k (mobile); maps 512 / 256 JPEG; Idle built from the rig; meshopt",
    "status": "validated",
    "quality": 3
   }
