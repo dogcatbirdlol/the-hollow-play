@@ -1,11 +1,12 @@
 {
  "version": 2,
- "generated": "2026-12-23T20:58:53.670Z",
+ "generated": "2026-12-23T22:14:56.014Z",
  "counts": {
   "pbr_texture": 28,
   "hdri": 2,
   "model": 103,
   "foliage_atlas": 4,
+  "decal_atlas": 1,
   "character": 8
  },
  "errors": [],
@@ -17987,6 +17988,36 @@
    },
    "layout": "textures/foliage/litter_layout.json",
    "usage": "alpha-tested card atlas",
+   "status": "validated",
+   "quality": 4
+  },
+  {
+   "name": "blood_atlas",
+   "kind": "decal_atlas",
+   "category": "gore",
+   "license": "CC0 1.0",
+   "source": "https://lycaeum.ultimacodex.com/blood-splatter/",
+   "authors": [
+    "Kevin Fishburne (Sanctimonia blood spatter, cut from source photographs)",
+    "ambientCG (Leaking012A photoscan)"
+   ],
+   "sourceNote": "splash/cast-off/arterial shapes: Sanctimonia CC0 photo-derived spatter set (lycaeum.ultimacodex.com/blood-splatter); wall run: ambientCG Leaking012A displacement (https://ambientcg.com/view?id=Leaking012A, CC0); pools, grout soak, drag smears, boot and hand prints, wounds: thickness fields made in tools/assets/make_blood.mjs. Recoloured by thickness (maroon to deep red), height-derived normal map, roughness map (fresh glossy / old matte).",
+   "maps": {
+    "color": {
+     "hi": "textures/blood/atlas_color_1k.png",
+     "mobile": "textures/blood/atlas_color_512.png"
+    },
+    "normal": {
+     "hi": "textures/blood/atlas_normal_1k.png",
+     "mobile": "textures/blood/atlas_normal_512.png"
+    },
+    "rough": {
+     "hi": "textures/blood/atlas_rough_1k.png",
+     "mobile": "textures/blood/atlas_rough_512.png"
+    }
+   },
+   "usage": "every blood decal in the game (envgore, gore hits and wounds, dressView blood decos)",
+   "optimization": "4x4 atlas, 2048 (hi) / 1024 (mobile) PNG",
    "status": "validated",
    "quality": 4
   },
