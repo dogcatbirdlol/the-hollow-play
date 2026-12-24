@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generated": "2026-12-24T02:16:30.367Z",
+ "generated": "2026-12-24T11:37:19.165Z",
  "counts": {
   "pbr_texture": 28,
   "hdri": 2,
-  "model": 104,
+  "model": 105,
   "foliage_atlas": 4,
   "decal_atlas": 1,
   "character": 8
@@ -17362,8 +17362,8 @@
    },
    "dims": [
     14.752,
-    12.548,
-    11.835
+    12.536,
+    11.832
    ],
    "pivotMin": [
     -5.602,
@@ -17371,8 +17371,8 @@
     -4.811
    ],
    "tris": {
-    "hi": 240349,
-    "lite": 240349,
+    "hi": 133414,
+    "lite": 56290,
     "far": null,
     "source": 243466
    },
@@ -17382,24 +17382,24 @@
       "name": "porch_atlas_v4_diff",
       "mime": "image/jpeg",
       "size": [
-       512,
-       512
+       1024,
+       1024
       ]
      },
      {
       "name": "porch_atlas_v4_nor",
       "mime": "image/jpeg",
       "size": [
-       512,
-       512
+       1024,
+       1024
       ]
      },
      {
       "name": "porch_atlas_v4_rough",
       "mime": "image/jpeg",
       "size": [
-       512,
-       512
+       1024,
+       1024
       ]
      }
     ],
@@ -17597,8 +17597,8 @@
     "type": "aabb",
     "size": [
      14.752,
-     12.548,
-     11.835
+     12.536,
+     11.832
     ]
    },
    "lod": [
@@ -17606,11 +17606,441 @@
    ],
    "usage": "two-storey 1955 American colonial house with porch and attached garage: the Ch1 residential street (variants: mirrored plan, garage, porch props, paint scheme, painted brick). Source upload: \"1955 Suburban House\" (per-object GLBs, generated in Blender Python; some textures CC0 Poly Haven / ambientCG scans)",
    "bytes": {
-    "hi": 21850156,
-    "mobile": 21847460,
-    "lite": 3233736
+    "hi": 20393484,
+    "mobile": 20201964,
+    "lite": 927068
    },
-   "optimization": "meshopt simplify 243466→240349 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 240349 tris",
+   "optimization": "meshopt simplify 243466→133414 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 56290 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "ambulance",
+   "kind": "model",
+   "category": "vehicle_prop",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/e6c4858d34f0440394c2aa772ebaca38",
+   "authors": [
+    "GRIP420 (model by Spaehling)"
+   ],
+   "path": {
+    "hi": "models/ambulance.glb",
+    "mobile": "models/mobile/ambulance.glb",
+    "lite": "models/mobile/ambulance_lite.glb",
+    "lod1": null,
+    "far": "models/mobile/ambulance_far.glb"
+   },
+   "dims": [
+    3.038,
+    3.011,
+    7.542
+   ],
+   "pivotMin": [
+    -1.519,
+    0,
+    -4.14
+   ],
+   "tris": {
+    "hi": 33288,
+    "lite": 20244,
+    "far": 4735,
+    "source": 33231
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "amb_lining",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "amb_floor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "amb_cabinet",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "amb_lining",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "amb_floor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "amb_cabinet",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Sprinter_413_Body_Interior_Mat",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Sprinter_413_Body_Front_Mat",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Sprinter_413_Wheel_Front_Mat",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Sprinter_413_Wheel_Rear_Mat",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Sprinter_413_Body_Back_Mat",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Glass_Mat",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "amb_door_inner",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "amb_lining",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "amb_floor",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "amb_cabinet",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     3.038,
+     3.011,
+     7.542
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "St. Agnes Hospital ambulance (ch2 lot), back doors open per the script; repainted with fictional St. Agnes / Ashbourne County EMS lettering, rear doors cut free and hinged open, compartment lined (tools/assets/make_ambulance.mjs). Source upload: \"Rettungswagen / Krankenwagen / Ambulance\"",
+   "bytes": {
+    "hi": 3896900,
+    "mobile": 1932056,
+    "lite": 849284
+   },
+   "optimization": "meshopt simplify 33231→33288 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 20244 tris",
    "status": "validated",
    "quality": 3
   },
@@ -19126,6 +19556,23 @@
    ],
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/Sofa_01",
+   "res": "1k"
+  },
+  {
+   "id": "ambulance",
+   "kind": "models",
+   "path": "source/models/ambulance",
+   "bytes": 9040470,
+   "files": 24,
+   "formats": [
+    "txt",
+    "png",
+    "bin",
+    "gltf",
+    "json"
+   ],
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/e6c4858d34f0440394c2aa772ebaca38",
    "res": "1k"
   },
   {
