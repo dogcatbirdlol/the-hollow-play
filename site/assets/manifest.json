@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generated": "2026-12-23T22:14:56.014Z",
+ "generated": "2026-12-24T02:16:30.367Z",
  "counts": {
   "pbr_texture": 28,
   "hdri": 2,
-  "model": 103,
+  "model": 104,
   "foliage_atlas": 4,
   "decal_atlas": 1,
   "character": 8
@@ -17341,6 +17341,276 @@
     "lite": 620860
    },
    "optimization": "meshopt simplify 76331→76331 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 30531 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "hf_house_1955",
+   "kind": "model",
+   "category": "house",
+   "license": "CC0 1.0",
+   "source": "https://huggingface.co/datasets/cfahlgren1/1955-suburban-house-objects",
+   "authors": [
+    "cfahlgren1 (Hugging Face)"
+   ],
+   "path": {
+    "hi": "models/hf_house_1955.glb",
+    "mobile": "models/mobile/hf_house_1955.glb",
+    "lite": "models/mobile/hf_house_1955_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    14.752,
+    12.548,
+    11.835
+   ],
+   "pivotMin": [
+    -5.602,
+    -0.4,
+    -4.811
+   ],
+   "tris": {
+    "hi": 240349,
+    "lite": 240349,
+    "far": null,
+    "source": 243466
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "porch_atlas_v4_diff",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "porch_atlas_v4_nor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "porch_atlas_v4_rough",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "porch_atlas_v4_diff",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "porch_atlas_v4_nor",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "porch_atlas_v4_rough",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "paint",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "fwood",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "plaster",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "metal",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "fabric",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "gloss",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glass",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "dark",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "wood",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "door",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "concrete",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "shutter",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "brick",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "props_tex",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "roof",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "lamp_tex",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "glass_props",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "bulb",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "siding",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "floor",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     14.752,
+     12.548,
+     11.835
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "two-storey 1955 American colonial house with porch and attached garage: the Ch1 residential street (variants: mirrored plan, garage, porch props, paint scheme, painted brick). Source upload: \"1955 Suburban House\" (per-object GLBs, generated in Blender Python; some textures CC0 Poly Haven / ambientCG scans)",
+   "bytes": {
+    "hi": 21850156,
+    "mobile": 21847460,
+    "lite": 3233736
+   },
+   "optimization": "meshopt simplify 243466→240349 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 240349 tris",
    "status": "validated",
    "quality": 3
   },
