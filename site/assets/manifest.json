@@ -1,12 +1,13 @@
 {
  "version": 2,
- "generated": "2026-12-24T11:37:19.165Z",
+ "generated": "2026-12-25T04:43:16.066Z",
  "counts": {
   "pbr_texture": 28,
   "hdri": 2,
-  "model": 105,
+  "model": 117,
   "foliage_atlas": 4,
   "decal_atlas": 1,
+  "sound": 2,
   "character": 8
  },
  "errors": [],
@@ -18045,6 +18046,1591 @@
    "quality": 3
   },
   {
+   "name": "mimic",
+   "kind": "model",
+   "category": "character",
+   "hero": true,
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/ce037bf3c08e40eea92df46e4ec32b16",
+   "authors": [
+    "LokitoBlu"
+   ],
+   "path": {
+    "hi": "models/mimic.glb",
+    "mobile": "models/mobile/mimic.glb",
+    "lite": "models/mobile/mimic_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    1.692,
+    1.78,
+    0.276
+   ],
+   "pivotMin": [
+    -0.846,
+    0,
+    -0.138
+   ],
+   "tris": {
+    "hi": 24231,
+    "lite": 12113,
+    "far": null,
+    "source": 24231
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "Body",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "Bottom",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "Hair",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "BLEND"
+    },
+    {
+     "name": "material",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     1.692,
+     1.78,
+     0.276
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "The Mimic (1.78 m): hunched grey body with ragged long hair, bare feet; rigged and animated at runtime (creatureRigs.js). Skin greyed. Source upload: \"Zombie (Female 1)\"",
+   "bytes": {
+    "hi": 9271532,
+    "mobile": 2859988,
+    "lite": 2287664
+   },
+   "optimization": "meshopt simplify 24231→24231 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 12113 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "bellman",
+   "kind": "model",
+   "category": "character",
+   "hero": true,
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/7688bbfe0b2e4375a5175c145404abf1",
+   "authors": [
+    "Pigcraft"
+   ],
+   "path": {
+    "hi": "models/bellman.glb",
+    "mobile": "models/mobile/bellman.glb",
+    "lite": "models/mobile/bellman_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    0.521,
+    2.35,
+    0.947
+   ],
+   "pivotMin": [
+    -0.26,
+    0,
+    -0.474
+   ],
+   "tris": {
+    "hi": 47560,
+    "lite": 21402,
+    "far": null,
+    "source": 1902422
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "tripo_mat_4964b0eb",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.521,
+     2.35,
+     0.947
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "The Bellman / Silas Grey (2.35 m): wide-brimmed hat, long black coat, face in shadow; rigged at runtime, brass bell added in code. Source upload: \"Witch Hunter in Long Coat and Wide Hat\"",
+   "bytes": {
+    "hi": 1828116,
+    "mobile": 1460736,
+    "lite": 385520
+   },
+   "optimization": "meshopt simplify 1902422→47560 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 21402 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "veiled",
+   "kind": "model",
+   "category": "character",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/7faadc8711ed4245afe3bbd0c47baa9b",
+   "authors": [
+    "PixForge"
+   ],
+   "path": {
+    "hi": "models/veiled.glb",
+    "mobile": "models/mobile/veiled.glb",
+    "lite": "models/mobile/veiled_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    0.546,
+    2.06,
+    0.546
+   ],
+   "pivotMin": [
+    -0.273,
+    0,
+    -0.273
+   ],
+   "tris": {
+    "hi": 17299,
+    "lite": 7783,
+    "far": null,
+    "source": 942184
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "mat0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.546,
+     2.06,
+     0.546
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "The Veiled (2.06 m): the sheet-wrapped figure cut from its diorama base; face hidden by the shader, cloth ripples at runtime. Source upload: \"Pocong Horror Action Figure\"",
+   "bytes": {
+    "hi": 727332,
+    "mobile": 526620,
+    "lite": 148532
+   },
+   "optimization": "meshopt simplify 942184→17299 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 7783 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "rootbound",
+   "kind": "model",
+   "category": "character",
+   "hero": true,
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/8198ff7e394c4213a08dbf89c6fbcdd7",
+   "authors": [
+    "Vasian-Digital3D"
+   ],
+   "path": {
+    "hi": "models/rootbound.glb",
+    "mobile": "models/mobile/rootbound.glb",
+    "lite": "models/mobile/rootbound_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    1.322,
+    0.659,
+    2.227
+   ],
+   "pivotMin": [
+    -0.581,
+    -0.258,
+    -2.312
+   ],
+   "tris": {
+    "hi": 22978,
+    "lite": 11489,
+    "far": null,
+    "source": 34859
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "24_Treant_0.2_0_0",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [
+    {
+     "name": "Treant",
+     "duration": 5.93
+    }
+   ],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     1.322,
+     0.659,
+     2.227
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "The Rootbound (2.55 m): rigged bark-and-root body with its walk cycle; leaves removed; green chest light added in code. Source upload: \"Treant\"",
+   "bytes": {
+    "hi": 2495140,
+    "mobile": 1573428,
+    "lite": 448764
+   },
+   "optimization": "meshopt simplify 34859→22978 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 11489 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "presence_root",
+   "kind": "model",
+   "category": "character",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/bf044450f89f409d973e9e8c770f51ee",
+   "authors": [
+    "Alice Newhouse"
+   ],
+   "path": {
+    "hi": "models/presence_root.glb",
+    "mobile": "models/mobile/presence_root.glb",
+    "lite": "models/mobile/presence_root_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    2.215,
+    4.198,
+    1.292
+   ],
+   "pivotMin": [
+    -1.108,
+    0.002,
+    -0.646
+   ],
+   "tris": {
+    "hi": 8036,
+    "lite": 4018,
+    "far": null,
+    "source": 133954
+   },
+   "textures": {
+    "hi": [],
+    "mobile": []
+   },
+   "materials": [
+    {
+     "name": "material_0",
+     "baseColor": false,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     2.215,
+     4.198,
+     1.292
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "The Hollow Presence: one root tendril, instanced 16x and tinted black-red into the Presence's mass. Source upload: \"Tree Root Tentacle\"",
+   "bytes": {
+    "hi": 167124,
+    "mobile": 167124,
+    "lite": 35412
+   },
+   "optimization": "meshopt simplify 133954→8036 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 4018 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "gore_meat",
+   "kind": "model",
+   "category": "character",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/7239ceff0bbf4510afe08656553978e0",
+   "authors": [
+    "KIMMEN_AWIP"
+   ],
+   "path": {
+    "hi": "models/gore_meat.glb",
+    "mobile": "models/mobile/gore_meat.glb",
+    "lite": "models/mobile/gore_meat_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    0.33,
+    0.22,
+    0.191
+   ],
+   "pivotMin": [
+    -0.165,
+    0,
+    -0.095
+   ],
+   "tris": {
+    "hi": 2700,
+    "lite": 1620,
+    "far": null,
+    "source": 2700
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "material",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.33,
+     0.22,
+     0.191
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Gore: torn raw meat chunks (gibs) and the meat at a severed limb's stump. Source upload: \"Meat raw Rib  game ready model\"",
+   "bytes": {
+    "hi": 1145548,
+    "mobile": 288712,
+    "lite": 242536
+   },
+   "optimization": "meshopt simplify 2700→2700 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 1620 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "gore_tbone",
+   "kind": "model",
+   "category": "character",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/87208f0bf9e34e5a94f90324db907a1a",
+   "authors": [
+    "Aparicio Silva 3D"
+   ],
+   "path": {
+    "hi": "models/gore_tbone.glb",
+    "mobile": "models/mobile/gore_tbone.glb",
+    "lite": "models/mobile/gore_tbone_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    0.039,
+    0.05,
+    0.009
+   ],
+   "pivotMin": [
+    -0.019,
+    0,
+    -0.005
+   ],
+   "tris": {
+    "hi": 1204,
+    "lite": 722,
+    "far": null,
+    "source": 1204
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "DefaultMaterial",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.039,
+     0.05,
+     0.009
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Gore: raw meat with bone (spare remains piece). Source upload: \"Raw T-Bone Meat (game asset ready)\"",
+   "bytes": {
+    "hi": 273000,
+    "mobile": 96676,
+    "lite": 69476
+   },
+   "optimization": "meshopt simplify 1204→1204 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 722 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "gore_femur",
+   "kind": "model",
+   "category": "character",
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/0647ff9a00924f40a06e08361cea176c",
+   "authors": [
+    "Tom O'Graphyx"
+   ],
+   "path": {
+    "hi": "models/gore_femur.glb",
+    "mobile": "models/mobile/gore_femur.glb",
+    "lite": "models/mobile/gore_femur_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    0.112,
+    0.419,
+    0.078
+   ],
+   "pivotMin": [
+    -0.055,
+    0.001,
+    -0.039
+   ],
+   "tris": {
+    "hi": 6264,
+    "lite": 3204,
+    "far": null,
+    "source": 179862
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "defaultMat",
+     "baseColor": true,
+     "normal": false,
+     "roughMetal": false,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.112,
+     0.419,
+     0.078
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "Gore: the broken bone end showing in a severed limb's stump. Source upload: \"Human femur bone\"",
+   "bytes": {
+    "hi": 261132,
+    "mobile": 250508,
+    "lite": 65824
+   },
+   "optimization": "meshopt simplify 179862→6264 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 3204 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "shrub_sorrel_01",
+   "kind": "model",
+   "category": "forest",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/shrub_sorrel_01",
+   "authors": [
+    "Rico Cilliers"
+   ],
+   "path": {
+    "hi": "models/shrub_sorrel_01.glb",
+    "mobile": "models/mobile/shrub_sorrel_01.glb",
+    "lite": "models/mobile/shrub_sorrel_01_lite.glb",
+    "lod1": "models/shrub_sorrel_01_lod1.glb",
+    "far": null
+   },
+   "dims": [
+    0.352,
+    0.058,
+    0.146
+   ],
+   "pivotMin": [
+    -0.186,
+    -0.001,
+    -0.124
+   ],
+   "tris": {
+    "hi": 2399,
+    "lite": 599,
+    "far": null,
+    "lod1": 600,
+    "source": 3319
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "shrub_sorrel_01_nor_gl",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "shrub_sorrel_01_diff-shrub_sorrel_01_alpha",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "shrub_sorrel_01_rough",
+      "mime": "image/png",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "shrub_sorrel_01_nor_gl",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "shrub_sorrel_01_diff-shrub_sorrel_01_alpha",
+      "mime": "image/png",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "shrub_sorrel_01_rough",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "shrub_sorrel_01",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "MASK"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.352,
+     0.058,
+     0.146
+    ]
+   },
+   "lod": [
+    "lod0",
+    "lod1"
+   ],
+   "usage": "wood sorrel clumps: yard edges, curb strips, forest floor",
+   "bytes": {
+    "hi": 294180,
+    "mobile": 175476,
+    "lite": 152512,
+    "lod1": 42624
+   },
+   "optimization": "meshopt simplify 3319→2399 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 599 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "cross_pein_hammer",
+   "kind": "model",
+   "category": "viewmodel",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/cross_pein_hammer",
+   "authors": [
+    "Tics"
+   ],
+   "path": {
+    "hi": "models/cross_pein_hammer.glb",
+    "mobile": "models/mobile/cross_pein_hammer.glb",
+    "lite": "models/mobile/cross_pein_hammer_lite.glb",
+    "lod1": "models/cross_pein_hammer_lod1.glb",
+    "far": null
+   },
+   "dims": [
+    0.099,
+    0.3,
+    0.024
+   ],
+   "pivotMin": [
+    -0.044,
+    -0.123,
+    -0.01
+   ],
+   "tris": {
+    "hi": 2124,
+    "lite": 530,
+    "far": null,
+    "lod1": 750,
+    "source": 2124
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "cross_pein_hammer_nor_gl",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "cross_pein_hammer_diff",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "cross_pein_hammer_metal-cross_pein_hammer_rough",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "cross_pein_hammer_nor_gl",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "cross_pein_hammer_diff",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "cross_pein_hammer_metal-cross_pein_hammer_rough",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "cross_pein_hammer",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.099,
+     0.3,
+     0.024
+    ]
+   },
+   "lod": [
+    "lod0",
+    "lod1"
+   ],
+   "usage": "right-hand tool (hammer, hotbar)",
+   "bytes": {
+    "hi": 153328,
+    "mobile": 63904,
+    "lite": 49424,
+    "lod1": 26656
+   },
+   "optimization": "meshopt simplify 2124→2124 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 530 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "bolt_cutters_01",
+   "kind": "model",
+   "category": "viewmodel",
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/bolt_cutters_01",
+   "authors": [
+    "Yann Kervran",
+    "Antanas Kep"
+   ],
+   "path": {
+    "hi": "models/bolt_cutters_01.glb",
+    "mobile": "models/mobile/bolt_cutters_01.glb",
+    "lite": "models/mobile/bolt_cutters_01_lite.glb",
+    "lod1": "models/bolt_cutters_01_lod1.glb",
+    "far": null
+   },
+   "dims": [
+    0.151,
+    0.803,
+    0.036
+   ],
+   "pivotMin": [
+    -0.08,
+    -0.487,
+    -0.014
+   ],
+   "tris": {
+    "hi": 3410,
+    "lite": 851,
+    "far": null,
+    "lod1": 999,
+    "source": 3410
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "bolt_cutters_01_nor_gl",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "bolt_cutters_01_diff",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     },
+     {
+      "name": "bolt_cutters_01_metal-bolt_cutters_01_rough",
+      "mime": "image/jpeg",
+      "size": [
+       512,
+       512
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "bolt_cutters_01_nor_gl",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "bolt_cutters_01_diff",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     },
+     {
+      "name": "bolt_cutters_01_metal-bolt_cutters_01_rough",
+      "mime": "image/jpeg",
+      "size": [
+       256,
+       256
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "bolt_cutters_01",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": false,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     0.151,
+     0.803,
+     0.036
+    ]
+   },
+   "lod": [
+    "lod0",
+    "lod1"
+   ],
+   "usage": "right-hand tool (bolt cutters, hotbar)",
+   "bytes": {
+    "hi": 231204,
+    "mobile": 93128,
+    "lite": 70176,
+    "lod1": 34128
+   },
+   "optimization": "meshopt simplify 3410→3410 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 851 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
+   "name": "fp_arms_real",
+   "kind": "model",
+   "category": "character",
+   "hero": true,
+   "license": "CC BY 4.0",
+   "source": "https://sketchfab.com/3d-models/c23ecebd0bb947059dc2448c8d3148e9",
+   "authors": [
+    "HuskySkullz (ethansr10)"
+   ],
+   "path": {
+    "hi": "models/fp_arms_real.glb",
+    "mobile": "models/mobile/fp_arms_real.glb",
+    "lite": "models/mobile/fp_arms_real_lite.glb",
+    "lod1": null,
+    "far": null
+   },
+   "dims": [
+    1.192,
+    0.074,
+    0.109
+   ],
+   "pivotMin": [
+    -0.596,
+    -0.037,
+    -0.063
+   ],
+   "tris": {
+    "hi": 56812,
+    "lite": 31244,
+    "far": null,
+    "source": 56812
+   },
+   "textures": {
+    "hi": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ],
+    "mobile": [
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     },
+     {
+      "name": "",
+      "mime": "image/jpeg",
+      "size": [
+       1024,
+       1024
+      ]
+     }
+    ]
+   },
+   "materials": [
+    {
+     "name": "fpa_sleeve",
+     "baseColor": false,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "fpa_skin",
+     "baseColor": true,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    },
+    {
+     "name": "fpa_cuff",
+     "baseColor": false,
+     "normal": true,
+     "roughMetal": true,
+     "ao": true,
+     "alpha": "OPAQUE"
+    }
+   ],
+   "anims": [],
+   "collision": {
+    "type": "aabb",
+    "size": [
+     1.192,
+     0.074,
+     0.109
+    ]
+   },
+   "lod": [
+    "lod0"
+   ],
+   "usage": "realistic first-person bare hands and sleeves (player viewmodel), driven by the pistol rig's animated joints. Source upload: \"FPS Arms\"",
+   "bytes": {
+    "hi": 4740308,
+    "mobile": 4423828,
+    "lite": 1774304
+   },
+   "optimization": "meshopt simplify 56812→56812 tris, meshopt compression, textures 512 (hi) / 256 (mobile) / 128 (lod1) JPEG; lite (Low/Medium instanced clutter) 31244 tris",
+   "status": "validated",
+   "quality": 3
+  },
+  {
    "name": "tree_conifer",
    "kind": "model",
    "category": "forest",
@@ -18722,6 +20308,67 @@
    "quality": 4
   },
   {
+   "name": "sfx_100cc0",
+   "kind": "sound",
+   "category": "sfx",
+   "license": "CC0 1.0",
+   "source": "https://opengameart.org/content/100-cc0-sfx",
+   "authors": [
+    "rubberduck"
+   ],
+   "files": [
+    "audio/sfx/bell_01.mp3",
+    "audio/sfx/bell_02.mp3",
+    "audio/sfx/bell_03.mp3",
+    "audio/sfx/door_01.mp3",
+    "audio/sfx/door_close_01.mp3",
+    "audio/sfx/door_close_02.mp3",
+    "audio/sfx/door_open.mp3",
+    "audio/sfx/glass_01.mp3",
+    "audio/sfx/hit_01.mp3",
+    "audio/sfx/hit_02.mp3",
+    "audio/sfx/hit_03.mp3",
+    "audio/sfx/hit_04.mp3",
+    "audio/sfx/key_open_01.mp3",
+    "audio/sfx/metal_03.mp3",
+    "audio/sfx/paper_01.mp3",
+    "audio/sfx/shot_01.mp3",
+    "audio/sfx/shot_02.mp3",
+    "audio/sfx/splash_01.mp3",
+    "audio/sfx/wooded_box_open.mp3"
+   ],
+   "usage": "gunshots, gore hits, doors, the bell, containers, distant knocks/metal",
+   "sourceNote": "bell_01, bell_02, bell_03, door_01, door_close_01, door_close_02, door_open, glass_01, hit_01, hit_02, hit_03, hit_04, key_open_01, metal_03, paper_01, shot_01, shot_02, splash_01, wooded_box_open (mono MP3 96 kbps, re-encoded from the OGG originals)",
+   "optimization": "mono MP3 96 kbps",
+   "credit": true,
+   "status": "validated"
+  },
+  {
+   "name": "sfx_steps",
+   "kind": "sound",
+   "category": "sfx",
+   "license": "CC0 1.0",
+   "source": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+   "authors": [
+    "TinyWorlds"
+   ],
+   "files": [
+    "audio/sfx/gravel.mp3",
+    "audio/sfx/leaves01.mp3",
+    "audio/sfx/leaves02.mp3",
+    "audio/sfx/mud02.mp3",
+    "audio/sfx/stone01.mp3",
+    "audio/sfx/wood01.mp3",
+    "audio/sfx/wood02.mp3",
+    "audio/sfx/wood03.mp3"
+   ],
+   "usage": "footsteps by surface, Rootbound steps",
+   "sourceNote": "gravel, leaves01, leaves02, mud02, stone01, wood01, wood02, wood03 (mono MP3 96 kbps, re-encoded from the OGG originals)",
+   "optimization": "mono MP3 96 kbps",
+   "credit": true,
+   "status": "validated"
+  },
+  {
    "name": "crew_mara",
    "kind": "character",
    "category": "crew",
@@ -18916,7 +20563,7 @@
    "kind": "character",
    "category": "crew",
    "license": "CC0 1.0",
-   "source": "https://grab3d.com/models/characters/teen-girl/",
+   "source": "https://grab3d.com/models/characters/female-mechanic/",
    "authors": [
     "Grab3D"
    ],
@@ -18993,14 +20640,14 @@
    "collision": {
     "type": "capsule",
     "height": 0.02,
-    "radius": 0.004
+    "radius": 0.0036666666666666666
    },
    "lod": [
     "lod0"
    ],
-   "usage": "June (crew): Grab3D \"Teen Girl\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D, per its LICENSE.txt), sage hoodie recoloured to a dark olive field jacket, black hair, charcoal cargo trousers; grime, wear and mud worked into the albedo and roughness (tools/assets/make_crew_real.mjs)",
+   "usage": "June (crew): Grab3D \"Female Mechanic\" rigged realistic human (CC0; AI-assisted source mesh made with Meshy and cleaned up by Grab3D, per its LICENSE.txt), an adult woman: orange coveralls recoloured to dark olive field drab, black tank top, black hair; grime, wear and mud worked into the albedo and roughness (tools/assets/make_crew_real.mjs)",
    "bytes": {
-    "hi": 808848
+    "hi": 923556
    },
    "optimization": "300k-tri source simplified to 22.5k (hi) / 9k (mobile) with meshoptimizer; maps 2K -> 1K (hi) / 512 (mobile) JPEG; walk/run kept in place as Walk/Run; Idle and Death built from the rig; meshopt compression",
    "status": "validated",
@@ -19608,6 +21255,35 @@
    "res": "1k"
   },
   {
+   "id": "bellman",
+   "kind": "models",
+   "path": "source/models/bellman",
+   "bytes": 117506955,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/bellman",
+   "res": "1k"
+  },
+  {
+   "id": "bolt_cutters_01",
+   "kind": "models",
+   "path": "source/models/bolt_cutters_01",
+   "bytes": 2497631,
+   "files": 5,
+   "formats": [
+    "bin",
+    "gltf",
+    "jpg"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/bolt_cutters_01",
+   "res": "1k"
+  },
+  {
    "id": "boulder_01",
    "kind": "models",
    "path": "source/models/boulder_01",
@@ -19714,6 +21390,21 @@
    "res": "1k"
   },
   {
+   "id": "cross_pein_hammer",
+   "kind": "models",
+   "path": "source/models/cross_pein_hammer",
+   "bytes": 1508699,
+   "files": 5,
+   "formats": [
+    "bin",
+    "gltf",
+    "jpg"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/cross_pein_hammer",
+   "res": "1k"
+  },
+  {
    "id": "crossover",
    "kind": "models",
    "path": "source/models/crossover",
@@ -19795,6 +21486,75 @@
    "source": "https://polyhaven.com/a/fire_alarm",
    "res": "1k",
    "polycount": 2705
+  },
+  {
+   "id": "fp_arms_ethan",
+   "kind": "models",
+   "path": "source/models/fp_arms_ethan",
+   "bytes": 10719325,
+   "files": 2,
+   "formats": [
+    "json",
+    "glb"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/fp_arms_ethan",
+   "res": "1k"
+  },
+  {
+   "id": "fp_arms_poly",
+   "kind": "models",
+   "path": "source/models/fp_arms_poly",
+   "bytes": 5151,
+   "files": 1,
+   "formats": [
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/fp_arms_poly",
+   "res": "1k"
+  },
+  {
+   "id": "gore_femur",
+   "kind": "models",
+   "path": "source/models/gore_femur",
+   "bytes": 6042411,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/gore_femur",
+   "res": "1k"
+  },
+  {
+   "id": "gore_meat",
+   "kind": "models",
+   "path": "source/models/gore_meat",
+   "bytes": 3766388,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/gore_meat",
+   "res": "1k"
+  },
+  {
+   "id": "gore_tbone",
+   "kind": "models",
+   "path": "source/models/gore_tbone",
+   "bytes": 2882999,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/gore_tbone",
+   "res": "1k"
   },
   {
    "id": "gothic_statue",
@@ -19920,6 +21680,20 @@
    ],
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/metal_stool_01",
+   "res": "1k"
+  },
+  {
+   "id": "mimic",
+   "kind": "models",
+   "path": "source/models/mimic",
+   "bytes": 14018187,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/mimic",
    "res": "1k"
   },
   {
@@ -20098,6 +21872,20 @@
    "res": "1k"
   },
   {
+   "id": "presence_root",
+   "kind": "models",
+   "path": "source/models/presence_root",
+   "bytes": 4980999,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/presence_root",
+   "res": "1k"
+  },
+  {
    "id": "rock_moss_set_02",
    "kind": "models",
    "path": "source/models/rock_moss_set_02",
@@ -20145,6 +21933,20 @@
    "source": "https://polyhaven.com/a/root_cluster_01",
    "res": "1k",
    "polycount": 225261
+  },
+  {
+   "id": "rootbound",
+   "kind": "models",
+   "path": "source/models/rootbound",
+   "bytes": 8769727,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/rootbound",
+   "res": "1k"
   },
   {
    "id": "school_bus",
@@ -20266,6 +22068,21 @@
    "polycount": 16955
   },
   {
+   "id": "shrub_sorrel_01",
+   "kind": "models",
+   "path": "source/models/shrub_sorrel_01",
+   "bytes": 1186333,
+   "files": 5,
+   "formats": [
+    "bin",
+    "gltf",
+    "jpg"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/shrub_sorrel_01",
+   "res": "1k"
+  },
+  {
    "id": "stone_01",
    "kind": "models",
    "path": "source/models/stone_01",
@@ -20350,6 +22167,20 @@
    "polycount": 62345
   },
   {
+   "id": "veiled",
+   "kind": "models",
+   "path": "source/models/veiled",
+   "bytes": 38893449,
+   "files": 2,
+   "formats": [
+    "glb",
+    "json"
+   ],
+   "license": "CC0 1.0",
+   "source": "https://polyhaven.com/a/veiled",
+   "res": "1k"
+  },
+  {
    "id": "vintage_cabinet_01",
    "kind": "models",
    "path": "source/models/vintage_cabinet_01",
@@ -20408,23 +22239,6 @@
    "license": "CC0 1.0",
    "source": "https://polyhaven.com/a/wall_clock",
    "res": "1k"
-  },
-  {
-   "id": "weed_plant_02",
-   "kind": "models",
-   "path": "source/models/weed_plant_02",
-   "bytes": 2048647,
-   "files": 6,
-   "formats": [
-    "json",
-    "jpg",
-    "bin",
-    "gltf"
-   ],
-   "license": "CC0 1.0",
-   "source": "https://polyhaven.com/a/weed_plant_02",
-   "res": "1k",
-   "polycount": 17062
   },
   {
    "id": "wooden_lantern_01",
